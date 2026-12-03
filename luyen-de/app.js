@@ -11,8 +11,8 @@ const variants = {
   },
   "de-goc": {
     title: "Đề gốc",
-    description: "Ôn câu hỏi nguyên văn từ đề mẫu, với bốn lựa chọn và ghi chú về cách chấm từng câu.",
-    file: "./questions-source.json?v=6",
+    description: "Luyện câu hỏi và bốn phương án từ đề mẫu, kèm ghi chú đối chiếu khi chấm.",
+    file: "./questions-source.json?v=7",
     firstEditionCount: 162,
   },
 };
@@ -616,4 +616,3 @@ async function render() {
 
 window.addEventListener("hashchange", render);
 render();
-
