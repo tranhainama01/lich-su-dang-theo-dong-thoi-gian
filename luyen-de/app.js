@@ -7,12 +7,14 @@ const variants = {
   "tu-bien-soan": {
     title: "Tự biên soạn",
     description: "Luyện theo các chủ đề của giáo trình Lịch sử Đảng và tài liệu hướng dẫn học tập NEU.",
-    file: "./questions-authored.json?v=6",
+    file: "./questions-authored.json?v=8",
+    notes: "./option-notes-authored.json?v=8",
   },
   "de-goc": {
     title: "Đề gốc",
     description: "Luyện câu hỏi và bốn phương án từ đề mẫu, kèm ghi chú đối chiếu khi chấm.",
-    file: "./questions-source.json?v=7",
+    file: "./questions-source.json?v=8",
+    notes: "./option-notes-source.json?v=8",
     firstEditionCount: 162,
   },
 };
@@ -104,8 +106,12 @@ function getBank(variant) {
           if (!res.ok) throw new Error("Question bank unavailable");
           return res.json();
         });
-    const request = response
-      .then((questions) => {
+    const notes = fetch(variants[variant].notes)
+      .then((res) => res.ok ? res.json() : null)
+      .catch(() => null);
+    const request = Promise.all([response, notes])
+      .then(([questions, optionNotes]) => {
+        for (const question of questions) question.optionNotes = optionNotes?.[question.id];
         const firstEditionCount = variants[variant].firstEditionCount;
         if (!firstEditionCount) return groupIntoStages(questions);
         // Keep the first edition's stages stable for saved answers and links.
@@ -265,6 +271,35 @@ function evidenceLine(question) {
   return line;
 }
 
+function optionBreakdown(question, selected = null) {
+  if (question.optionNotes?.length !== question.options.length) return null;
+  const section = el("section", "option-breakdown");
+  section.append(el("h3", "", "Giải thích từng phương án"));
+  const list = el("ol", "option-explanations");
+  question.optionNotes.forEach(([description, reference], index) => {
+    const row = el("li", "option-explanation");
+    const expected = isScorable(question) && index === question.answer;
+    if (expected) row.classList.add("explained-correct");
+    const lead = el("div", "explained-lead");
+    const text = el("div", "explained-text");
+    lead.append(el("span", "explained-label", label(question, index)));
+    text.append(el("p", "explained-choice", question.options[index]));
+    const tags = el("div", "explained-tags");
+    if (expected) tags.append(el("span", "explain-tag expected", "Đáp án cần chọn"));
+    if (index === selected) tags.append(el("span", "explain-tag", "Bạn đã chọn"));
+    if (index === question.sourceAnswer && question.sourceAnswer !== question.answer) {
+      tags.append(el("span", "explain-tag original", "Mẫu chọn"));
+    }
+    if (tags.childElementCount) text.append(tags);
+    text.append(el("p", "explained-note", description));
+    if (reference) text.append(el("p", "explained-reference", reference));
+    row.append(lead, text);
+    list.append(row);
+  });
+  section.append(list);
+  return section;
+}
+
 function reviewQuestions(stages) {
   return stages.flat().filter((question) => !isScorable(question));
 }
@@ -285,9 +320,12 @@ function reviewView(stages, variant) {
     const summary = el("summary", "", question.prompt);
     const body = el("div", "review-body");
     body.append(sourceLine(question));
-    const choices = el("ul", "review-choices");
-    question.options.forEach((_, index) => choices.append(el("li", "", fullAnswer(question, index))));
-    body.append(choices);
+    const explanations = optionBreakdown(question);
+    if (!explanations) {
+      const choices = el("ul", "review-choices");
+      question.options.forEach((_, index) => choices.append(el("li", "", fullAnswer(question, index))));
+      body.append(choices);
+    }
 
     const initial = el("p", "review-key");
     const answer = Number.isInteger(question.sourceAnswer)
@@ -304,6 +342,7 @@ function reviewView(stages, variant) {
       body.append(rationale);
     }
     if (question.evidence) body.append(evidenceLine(question));
+    if (explanations) body.append(explanations);
     card.append(summary, body);
     list.append(card);
     return card;
@@ -353,7 +392,8 @@ function paintAnswer(question, selected, controls, feedback, actions) {
       el("p", "", question.grading === "ambiguous" ? "Đề có vấn đề về câu hỏi hoặc lựa chọn." : "Chưa đủ căn cứ để xác định đáp án."),
     );
   }
-  if (question.explanation) feedback.append(el("p", "", question.explanation));
+  const repeated = question.optionNotes?.some(([text]) => text === question.explanation);
+  if (question.explanation && !repeated) feedback.append(el("p", "verdict-explanation", question.explanation));
   if (question.evidence) feedback.append(evidenceLine(question));
 
   if (hasSourceAnswer || question.sourceNote) {
@@ -370,6 +410,8 @@ function paintAnswer(question, selected, controls, feedback, actions) {
     if (question.sourceNote) original.append(el("p", "", question.sourceNote));
     feedback.append(original);
   }
+  const explanations = optionBreakdown(question, selected);
+  if (explanations) feedback.append(explanations);
   feedback.hidden = false;
   actions.hidden = false;
 }
@@ -473,7 +515,7 @@ function quiz(variant, stageNumber, questions, state, mode) {
   options.setAttribute("role", "group");
   options.setAttribute("aria-label", "Bốn lựa chọn");
   const feedback = el("div", "feedback");
-  feedback.setAttribute("role", "status");
+  feedback.setAttribute("aria-label", "Kết quả và giải thích");
   feedback.hidden = true;
   const actions = el("div", "quiz-actions");
   actions.hidden = true;
@@ -509,7 +551,7 @@ function quiz(variant, stageNumber, questions, state, mode) {
       meter.value = updated.answers.length;
       paintAnswer(question, index, controls, feedback, actions);
       focusHeading(feedback.querySelector("h2"));
-      feedback.scrollIntoView({ block: "nearest", behavior: "instant" });
+      feedback.scrollIntoView({ block: "start", behavior: "instant" });
     }, "option");
     control.append(el("span", "option-letter", label(question, index)), el("span", "", text));
     options.append(control);
