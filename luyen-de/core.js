@@ -75,7 +75,8 @@ export function isValidAttempt(attempt, questions) {
   return attempt.ids.every((id) => ids.has(id))
     && Number.isInteger(attempt.cursor)
     && attempt.cursor >= 0 && attempt.cursor < attempt.ids.length
-    && [attempt.cursor, attempt.cursor + 1].includes(attempt.answers.length)
+    && attempt.answers.length >= attempt.cursor
+    && attempt.answers.length <= attempt.ids.length
     && attempt.answers.every((answer) => Number.isInteger(answer) && Boolean(LETTERS[answer]));
 }
 

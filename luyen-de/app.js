@@ -1,7 +1,7 @@
 import {
   LETTERS, groupIntoStages, newAttempt, answerAttempt, finishAttempt,
   readRoute, answerDiffers, isScorable, isValidAttempt,
-} from "./core.js?v=6";
+} from "./core.js?v=9";
 
 const variants = {
   "tu-bien-soan": {
@@ -24,6 +24,7 @@ const returnLink = document.getElementById("return-link");
 const storageKey = "lich-su-dang-neu-progress-v1";
 const gradingRevision = 6;
 const reviewSection = "khong-tinh-diem";
+const desktopQuiz = window.matchMedia("(min-width: 1000px)");
 const revisedAuthored = new Set(["TS-001", "TS-011", "TS-016", "TS-026", "TS-046", "TS-074", "TS-085", "TS-088", "TS-093", "TS-102", "TS-118", "TS-145", "TS-148", "TS-183", "TS-185", "TS-242", "TS-267", "TS-278", "TS-282", "TS-298", "TS-304", "TS-309", "TS-310", "TS-317", "TS-319", "TS-323", "TS-434", "TS-437", "TS-454", "TS-463", "TS-495", "TS-503", "TS-505", "TS-507"]);
 const revisedSource = new Set(["d086-159", "x-l06-6-20-1", "x-d059-1-004-1", "x-d059-3-021-1", "x-d086-30-287-1", "x-d086-37-88-1", "d075-table-15"]);
 function migrateDrafts(state, variant) {
@@ -362,7 +363,7 @@ function reviewView(stages, variant) {
   return view;
 }
 
-function paintAnswer(question, selected, controls, feedback, actions) {
+function paintAnswer(question, selected, controls, feedback) {
   const scorable = isScorable(question);
   const correct = selected === question.answer;
   controls.forEach((control, index) => {
@@ -413,7 +414,6 @@ function paintAnswer(question, selected, controls, feedback, actions) {
   const explanations = optionBreakdown(question, selected);
   if (explanations) feedback.append(explanations);
   feedback.hidden = false;
-  actions.hidden = false;
 }
 
 function latestResult(state) {
@@ -496,13 +496,16 @@ function stageMenu(variant, stageNumber, questions, state) {
 
 function quiz(variant, stageNumber, questions, state, mode) {
   const attempt = state.attempts[mode];
+  const cursor = attempt.cursor;
+  const selected = attempt.answers[cursor];
+  const answered = Number.isInteger(selected);
   const questionById = new Map(questions.map((question) => [question.id, question]));
-  const question = questionById.get(attempt.ids[attempt.cursor]);
+  const question = questionById.get(attempt.ids[cursor]);
   const view = el("section", "quiz");
   const meta = el("div", "meta-row");
   meta.append(
     el("strong", "", variants[variant].title + " · Chặng " + stageNumber + (attempt.mode === "retry" ? " · Làm lại câu sai" : "")),
-    el("span", "", "Câu " + (attempt.cursor + 1) + "/" + attempt.ids.length),
+    el("span", "", "Câu " + (cursor + 1) + "/" + attempt.ids.length),
   );
   const meter = el("progress", "progress");
   meter.max = attempt.ids.length;
@@ -511,19 +514,32 @@ function quiz(variant, stageNumber, questions, state, mode) {
 
   const card = el("div", "question-box");
   const heading = el("h1", "", question.prompt);
+  const layout = el("div", "question-layout");
   const options = el("div", "options");
   options.setAttribute("role", "group");
   options.setAttribute("aria-label", "Bốn lựa chọn");
   const feedback = el("div", "feedback");
+  feedback.setAttribute("role", "region");
   feedback.setAttribute("aria-label", "Kết quả và giải thích");
+  feedback.tabIndex = 0;
   feedback.hidden = true;
-  const actions = el("div", "quiz-actions");
-  actions.hidden = true;
-  const last = attempt.cursor === attempt.ids.length - 1;
+  const actions = el("nav", "quiz-actions");
+  actions.setAttribute("aria-label", "Chuyển câu hỏi");
+  actions.hidden = cursor === 0 && !answered;
+  const last = cursor === attempt.ids.length - 1;
 
-  const next = button(last ? "Xem kết quả" : "Câu tiếp theo →", () => {
+  const previous = button("Câu trước", () => {
     const current = state.attempts[mode];
-    if (current?.answers.length !== attempt.cursor + 1) return;
+    if (current?.cursor !== cursor || cursor === 0) return;
+    current.cursor -= 1;
+    save();
+    render();
+  }, "cta secondary previous-question");
+  previous.hidden = cursor === 0;
+
+  const next = button(last ? "Xem kết quả" : "Câu tiếp theo", () => {
+    const current = state.attempts[mode];
+    if (current?.cursor !== cursor || !Number.isInteger(current.answers[cursor])) return;
     if (last) {
       const summary = finishAttempt(current, questions);
       summary.gradingRevision = gradingRevision;
@@ -538,29 +554,32 @@ function quiz(variant, stageNumber, questions, state, mode) {
       render();
     }
   });
-  actions.append(next);
+  next.hidden = !answered;
+  actions.append(previous, next);
 
   const controls = question.options.map((text, index) => {
     const control = button("", () => {
       const current = state.attempts[mode];
-      if (!current) return;
+      if (current?.cursor !== cursor) return;
       const updated = answerAttempt(current, index);
       if (updated === current) return;
       state.attempts[mode] = updated;
       save();
       meter.value = updated.answers.length;
-      paintAnswer(question, index, controls, feedback, actions);
+      paintAnswer(question, index, controls, feedback);
+      next.hidden = false;
+      actions.hidden = false;
       focusHeading(feedback.querySelector("h2"));
-      feedback.scrollIntoView({ block: "start", behavior: "instant" });
+      if (!desktopQuiz.matches) feedback.scrollIntoView({ block: "start", behavior: "instant" });
     }, "option");
     control.append(el("span", "option-letter", label(question, index)), el("span", "", text));
     options.append(control);
     return control;
   });
-  card.append(heading, sourceLine(question, true), options, feedback);
+  layout.append(options, feedback);
+  card.append(heading, sourceLine(question, true), layout);
   view.append(meta, meter, card, actions);
-  const selected = attempt.answers[attempt.cursor];
-  if (Number.isInteger(selected)) paintAnswer(question, selected, controls, feedback, actions);
+  if (answered) paintAnswer(question, selected, controls, feedback);
   return view;
 }
 
