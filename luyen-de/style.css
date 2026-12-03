@@ -67,6 +67,18 @@ h1[tabindex]:focus, h2[tabindex]:focus { outline: none; }
 }
 .review-shortcut:hover { border-color: #829b86; background: #e1eddf; }
 .review-arrow { font-size: 1.15rem; line-height: 1; }
+.starred-shortcut { justify-content: flex-start; }
+.starred-icon, .star-count { flex: none; display: grid; place-items: center; border-radius: 8px; }
+.starred-icon { width: 30px; height: 30px; background: var(--sand); color: #684615; font-size: 1.1rem; }
+.star-count { margin-inline-start: auto; min-width: 28px; height: 28px; padding-inline: 6px; background: var(--white); font-size: .85rem; }
+.starred-page h1 { font-size: clamp(1.6rem, 5vw, 2.35rem); letter-spacing: -.045em; line-height: 1.2; }
+.starred-page .result-note { margin-top: 10px; }
+.starred-list { padding: 0; margin: 14px 0 0; list-style: none; }
+.starred-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 12px 14px; }
+.starred-copy { min-width: 0; overflow-wrap: anywhere; }
+.starred-bank { color: var(--green); font-size: .8rem; font-weight: 720; }
+.starred-copy h2 { font-size: 1rem; margin-top: 3px; line-height: 1.42; }
+.starred-copy .source-line { margin: 6px 0 0; }
 .review { width: min(100%, 708px); margin: clamp(18px, 5vw, 38px) auto 38px; }
 .review-heading {
   display: flex;
@@ -130,6 +142,13 @@ h1[tabindex]:focus, h2[tabindex]:focus { outline: none; }
 .progress::-moz-progress-bar { background: #416f4c; }
 .question-box, .result-box { padding: clamp(16px, 4.5vw, 28px); border-radius: var(--radius); border: 1px solid var(--line); background: var(--white); }
 .question-box h1 { font-size: clamp(1.25rem, 4.5vw, 1.8rem); letter-spacing: -.026em; line-height: 1.34; overflow-wrap: anywhere; }
+.question-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.question-head h1 { min-width: 0; }
+.review-source { align-items: center; margin-bottom: 10px; }
+.review-source .source-line { margin: 0; }
+.star-button { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 1px solid #beccbc; border-radius: 10px; background: var(--white); color: var(--green-deep); padding: 0; font: 1.6rem/1 system-ui, sans-serif; }
+.star-button:hover { background: var(--mint); border-color: #829b86; }
+.star-button[aria-pressed="true"] { background: var(--sand); border-color: #a98142; color: #684615; }
 .source-line { margin: 9px 0 17px; color: var(--muted); font-size: .84rem; overflow-wrap: anywhere; }
 .source-line a { text-underline-offset: .16em; }
 .options { display: grid; gap: 8px; }

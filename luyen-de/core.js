@@ -56,11 +56,14 @@ export function readRoute(hash, variants) {
   const [requested, stageMarker, stage, view] = hash.replace(/^#/, "").split("/");
   const variant = variants.includes(requested) ? requested : variants[0];
   const stageNumber = stageMarker === "chang" && /^\d+$/.test(stage) ? Number(stage) : null;
+  const starred = stageMarker === "da-danh-dau";
+  const requestedView = starred ? stage : view;
   return {
     variant,
     stageNumber,
-    view: ["lam", "lam-lai", "ket-qua"].includes(view) ? view : null,
+    view: ["lam", "lam-lai", "ket-qua"].includes(requestedView) ? requestedView : null,
     review: stageMarker === "khong-tinh-diem",
+    starred,
   };
 }
 

@@ -1,7 +1,7 @@
 import {
   LETTERS, groupIntoStages, newAttempt, answerAttempt, finishAttempt,
   readRoute, answerDiffers, isScorable, isValidAttempt,
-} from "./core.js?v=9";
+} from "./core.js?v=10";
 
 const variants = {
   "tu-bien-soan": {
@@ -22,6 +22,8 @@ const main = document.getElementById("main");
 const brand = document.getElementById("brand");
 const returnLink = document.getElementById("return-link");
 const storageKey = "lich-su-dang-neu-progress-v1";
+const starredKey = "lich-su-dang-neu-starred-v1";
+const starredPracticeKey = "lich-su-dang-neu-starred-practice-v1";
 const gradingRevision = 6;
 const reviewSection = "khong-tinh-diem";
 const desktopQuiz = window.matchMedia("(min-width: 1000px)");
@@ -51,6 +53,24 @@ try {
   storageAvailable = false;
 }
 
+function readSaved(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key));
+  } catch {
+    return null;
+  }
+}
+
+function loadStars() {
+  const saved = readSaved(starredKey);
+  return new Set(Array.isArray(saved) ? saved.filter((value) => typeof value === "string") : []);
+}
+
+let starredIds = loadStars();
+const storedStarredPractice = readSaved(starredPracticeKey);
+const starredPractice = { attempts: { all: storedStarredPractice?.attempt }, lastResult: storedStarredPractice?.lastResult };
+let starsStored = true;
+
 function el(tag, className, content) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -69,6 +89,35 @@ function button(text, handler, className = "cta") {
   node.type = "button";
   node.addEventListener("click", handler);
   return node;
+}
+
+function starKey(variant, questionId) {
+  return variant + "/" + questionId;
+}
+
+function paintStar(control) {
+  const marked = starredIds.has(control.dataset.star);
+  control.setAttribute("aria-pressed", String(marked));
+  control.title = marked ? "Bỏ đánh dấu sao" : "Đánh dấu sao";
+  control.firstElementChild.textContent = marked ? "★" : "☆";
+}
+
+function starButton(key, afterToggle) {
+  const control = button("", () => {
+    if (starsStored) starredIds = loadStars();
+    if (starredIds.has(key)) starredIds.delete(key);
+    else starredIds.add(key);
+    starsStored = saveLocal(starredKey, [...starredIds]);
+    for (const star of main.querySelectorAll("[data-star]")) paintStar(star);
+    if (afterToggle) afterToggle();
+  }, "star-button");
+  control.dataset.star = key;
+  control.setAttribute("aria-label", "Đánh dấu sao");
+  const icon = el("span");
+  icon.setAttribute("aria-hidden", "true");
+  control.append(icon);
+  paintStar(control);
+  return control;
 }
 
 function external(text, url, allowed = true) {
@@ -91,6 +140,10 @@ function attemptRoute(variant, stage, mode) {
 
 function reviewRoute(variant = "de-goc") {
   return route(variant) + "/" + reviewSection;
+}
+
+function starredRoute(variant, view = null) {
+  return route(variant) + "/da-danh-dau" + (view ? "/" + view : "");
 }
 
 function go(hash) {
@@ -151,11 +204,20 @@ function stageState(variant, stageNumber) {
 
 function save() {
   if (!storageAvailable) return;
+  storageAvailable = saveLocal(storageKey, progress);
+}
+
+function saveLocal(key, data) {
   try {
-    localStorage.setItem(storageKey, JSON.stringify(progress));
+    localStorage.setItem(key, JSON.stringify(data));
+    return true;
   } catch {
-    storageAvailable = false;
+    return false;
   }
+}
+
+function saveStarredPractice() {
+  saveLocal(starredPracticeKey, { attempt: starredPractice.attempts.all, lastResult: starredPractice.lastResult });
 }
 
 function show(view, title, focus = true) {
@@ -206,6 +268,11 @@ function dashboard(variant, stages) {
     el("p", "metric", totalQuestions + " câu · " + stages.length + " chặng"),
   );
   view.append(navigation, hero);
+  const markedLink = anchor("", starredRoute(variant), "review-shortcut starred-shortcut");
+  const star = el("span", "starred-icon", "★");
+  star.setAttribute("aria-hidden", "true");
+  markedLink.append(star, el("span", "", "Câu đã đánh dấu"), el("span", "star-count", String(starredIds.size)));
+  view.append(markedLink);
   {
     const unscored = reviewQuestions(stages).length;
     hero.append(el("p", "grading-count", (totalQuestions - unscored) + " câu có đáp án đối chiếu · " + unscored + " câu cần lưu ý"));
@@ -320,7 +387,9 @@ function reviewView(stages, variant) {
     card.open = index === 0;
     const summary = el("summary", "", question.prompt);
     const body = el("div", "review-body");
-    body.append(sourceLine(question));
+    const meta = el("div", "question-head review-source");
+    meta.append(sourceLine(question), starButton(starKey(variant, question.id)));
+    body.append(meta);
     const explanations = optionBreakdown(question);
     if (!explanations) {
       const choices = el("ul", "review-choices");
@@ -494,7 +563,7 @@ function stageMenu(variant, stageNumber, questions, state) {
   return view;
 }
 
-function quiz(variant, stageNumber, questions, state, mode) {
+function quiz({ variant, questions, state, mode, context, finishRoute, persist }) {
   const attempt = state.attempts[mode];
   const cursor = attempt.cursor;
   const selected = attempt.answers[cursor];
@@ -504,7 +573,7 @@ function quiz(variant, stageNumber, questions, state, mode) {
   const view = el("section", "quiz");
   const meta = el("div", "meta-row");
   meta.append(
-    el("strong", "", variants[variant].title + " · Chặng " + stageNumber + (attempt.mode === "retry" ? " · Làm lại câu sai" : "")),
+    el("strong", "", question.bank ? context + " · " + variants[question.bank].title : context),
     el("span", "", "Câu " + (cursor + 1) + "/" + attempt.ids.length),
   );
   const meter = el("progress", "progress");
@@ -513,7 +582,8 @@ function quiz(variant, stageNumber, questions, state, mode) {
   meter.setAttribute("aria-label", "Số câu đã trả lời");
 
   const card = el("div", "question-box");
-  const heading = el("h1", "", question.prompt);
+  const heading = el("div", "question-head");
+  heading.append(el("h1", "", question.prompt), starButton(question.bank ? question.id : starKey(variant, question.id)));
   const layout = el("div", "question-layout");
   const options = el("div", "options");
   options.setAttribute("role", "group");
@@ -532,7 +602,7 @@ function quiz(variant, stageNumber, questions, state, mode) {
     const current = state.attempts[mode];
     if (current?.cursor !== cursor || cursor === 0) return;
     current.cursor -= 1;
-    save();
+    persist();
     render();
   }, "cta secondary previous-question");
   previous.hidden = cursor === 0;
@@ -544,13 +614,13 @@ function quiz(variant, stageNumber, questions, state, mode) {
       const summary = finishAttempt(current, questions);
       summary.gradingRevision = gradingRevision;
       state.lastResult = summary;
-      if (attempt.mode === "all") state.fullResult = summary;
+      if (attempt.mode === "all" && !question.bank) state.fullResult = summary;
       delete state.attempts[mode];
-      save();
-      go(route(variant, stageNumber, "ket-qua"));
+      persist();
+      go(finishRoute);
     } else {
       current.cursor += 1;
-      save();
+      persist();
       render();
     }
   });
@@ -564,7 +634,7 @@ function quiz(variant, stageNumber, questions, state, mode) {
       const updated = answerAttempt(current, index);
       if (updated === current) return;
       state.attempts[mode] = updated;
-      save();
+      persist();
       meter.value = updated.answers.length;
       paintAnswer(question, index, controls, feedback);
       next.hidden = false;
@@ -583,13 +653,12 @@ function quiz(variant, stageNumber, questions, state, mode) {
   return view;
 }
 
-function results(variant, stageNumber, questions, stages, state) {
-  const summary = latestResult(state);
+function resultBox(context, title, summary) {
   const view = el("section", "result");
   const box = el("div", "result-box");
   box.append(
-    el("p", "result-context", variants[variant].title + " · Chặng " + stageNumber + (summary.mode === "retry" ? " · Làm lại câu sai" : "")),
-    el("h1", "", "Kết quả chặng " + stageNumber),
+    el("p", "result-context", context),
+    el("h1", "", title),
   );
   const metrics = el("div", "result-grid");
   const correct = el("div", "result-metric");
@@ -602,6 +671,14 @@ function results(variant, stageNumber, questions, stages, state) {
   if (summary.total > 0 && !summary.wrongIds.length) {
     box.append(el("p", "result-note", "Bạn trả lời đúng tất cả các câu có tính điểm trong lượt này."));
   }
+  view.append(box);
+  return { view, box };
+}
+
+function results(variant, stageNumber, questions, stages, state) {
+  const summary = latestResult(state);
+  const context = variants[variant].title + " · Chặng " + stageNumber + (summary.mode === "retry" ? " · Làm lại câu sai" : "");
+  const { view, box } = resultBox(context, "Kết quả chặng " + stageNumber, summary);
   if (summary.gradingRevision !== gradingRevision) {
     box.append(el("p", "result-note", "Kết quả này dùng đáp án lúc bạn làm. Làm lại cả chặng để chấm theo đáp án hiện tại."));
   }
@@ -619,8 +696,97 @@ function results(variant, stageNumber, questions, stages, state) {
   }
   actions.append(anchor("Danh sách chặng", route(variant), "cta secondary"));
   box.append(actions);
-  view.append(box);
   return view;
+}
+
+function starredQuestions(banks) {
+  const wanted = new Set([...(starredPractice.attempts.all?.ids || []), ...starredIds]);
+  return Object.entries(banks).flatMap(([bank, stages]) => stages.flat().flatMap((question) => {
+    const id = starKey(bank, question.id);
+    return wanted.has(id) ? [{ ...question, id, bank }] : [];
+  }));
+}
+
+function starredMenu(variant, questions) {
+  const selected = questions.filter(({ id }) => starredIds.has(id));
+  const view = el("section", "review starred-page");
+  const intro = el("div", "result-box");
+  const title = el("h1", "", "Câu đã đánh dấu");
+  const count = el("p", "stage-meta");
+  count.setAttribute("role", "status");
+  const empty = el("p", "result-note", "Bấm ☆ ở cạnh câu hỏi khi làm đề để lưu câu đó vào đây.");
+  const storageNote = el("p", "stage-meta", "Trình duyệt chưa lưu được dấu sao. Dấu sao hiện tại chỉ có trong trang đang mở.");
+  const actions = el("div", "result-actions");
+  const draft = starredPractice.attempts.all;
+  const canResume = isValidAttempt(draft, questions);
+  if (canResume) {
+    actions.append(anchor("Tiếp tục lượt đang làm · " + draft.answers.length + "/" + draft.ids.length,
+      starredRoute(variant, "lam"), "cta"));
+  }
+  const start = button(canResume ? "Bắt đầu lượt mới" : "Luyện câu đã đánh dấu", () => {
+    const current = selected.filter(({ id }) => starredIds.has(id));
+    if (!current.length) return;
+    if (canResume && draft.answers.length > 0
+      && !window.confirm("Bỏ tiến độ lượt luyện câu đánh dấu đang dở để bắt đầu lượt mới?")) return;
+    starredPractice.attempts.all = newAttempt(current);
+    saveStarredPractice();
+    go(starredRoute(variant, "lam"));
+  }, canResume ? "cta secondary" : "cta");
+  actions.append(start);
+  intro.append(title, count, empty, storageNote, actions);
+  view.append(intro);
+
+  function updateCount() {
+    const remaining = selected.filter(({ id }) => starredIds.has(id)).length;
+    count.textContent = remaining + " câu từ hai bộ đề";
+    empty.hidden = remaining > 0;
+    start.hidden = remaining === 0;
+    actions.hidden = remaining === 0 && !canResume;
+    storageNote.hidden = starsStored;
+  }
+
+  const list = el("ul", "review-list starred-list");
+  for (const question of selected) {
+    const row = el("li", "review-card starred-row");
+    const copy = el("div", "starred-copy");
+    copy.append(el("p", "starred-bank", variants[question.bank].title), el("h2", "", question.prompt), sourceLine(question, true));
+    const toggle = starButton(question.id, () => {
+      const next = row.nextElementSibling || row.previousElementSibling;
+      row.remove();
+      updateCount();
+      if (next) next.querySelector("button").focus({ preventScroll: true });
+      else focusHeading(title);
+    });
+    toggle.setAttribute("aria-label", "Đánh dấu sao cho câu “" + question.prompt + "”");
+    row.append(copy, toggle);
+    list.append(row);
+  }
+  view.append(list);
+  updateCount();
+  return view;
+}
+
+function showStarred(variant, view, banks) {
+  const questions = starredQuestions(banks);
+  const name = "Câu đã đánh dấu";
+  if (view === "lam" && isValidAttempt(starredPractice.attempts.all, questions)) {
+    returnLink.href = starredRoute(variant);
+    returnLink.textContent = name;
+    show(quiz({
+      variant, questions, state: starredPractice, mode: "all", context: name,
+      finishRoute: starredRoute(variant, "ket-qua"), persist: saveStarredPractice,
+    }), name);
+  } else if (view === "ket-qua" && starredPractice.lastResult) {
+    returnLink.href = starredRoute(variant);
+    returnLink.textContent = name;
+    const { view: result, box } = resultBox(name, "Kết quả lượt luyện", starredPractice.lastResult);
+    const actions = el("div", "result-actions");
+    actions.append(anchor("Về câu đã đánh dấu", starredRoute(variant), "cta"));
+    box.append(actions);
+    show(result, "Kết quả lượt luyện");
+  } else {
+    show(starredMenu(variant, questions), name);
+  }
 }
 
 async function render() {
@@ -630,16 +796,22 @@ async function render() {
   const linkedRoute = query.get("muc") === reviewSection && linkedVariant === "de-goc"
     ? reviewRoute()
     : route(linkedVariant);
-  const { variant, stageNumber, view, review } = readRoute(location.hash || linkedRoute, Object.keys(variants));
+  const { variant, stageNumber, view, review, starred } = readRoute(location.hash || linkedRoute, Object.keys(variants));
   brand.href = route(variant);
   returnLink.href = route(variant);
   returnLink.textContent = "Danh sách chặng";
-  returnLink.hidden = stageNumber == null && !review;
+  returnLink.hidden = stageNumber == null && !review && !starred;
   main.setAttribute("aria-busy", "true");
   let stages;
+  let starredBanks;
 
   try {
-    stages = await getBank(variant);
+    if (starred) {
+      const entries = await Promise.all(Object.keys(variants).map(async (key) => [key, await getBank(key)]));
+      starredBanks = Object.fromEntries(entries);
+    } else {
+      stages = await getBank(variant);
+    }
   } catch {
     if (id !== renderId) return;
     const error = el("section", "error");
@@ -648,6 +820,11 @@ async function render() {
     return;
   }
   if (id !== renderId) return;
+
+  if (starred) {
+    showStarred(variant, view, starredBanks);
+    return;
+  }
 
   if (review) {
     show(reviewView(stages, variant), "Câu không tính điểm");
@@ -669,11 +846,26 @@ async function render() {
   if (["lam", "lam-lai"].includes(view) && isValidAttempt(state.attempts[mode], questions)) {
     returnLink.textContent = "Chế độ luyện";
     returnLink.href = route(variant, stageNumber);
-    show(quiz(variant, stageNumber, questions, state, mode), "Chặng " + stageNumber);
+    const context = variants[variant].title + " · Chặng " + stageNumber + (mode === "retry" ? " · Làm lại câu sai" : "");
+    show(quiz({
+      variant, questions, state, mode, context,
+      finishRoute: route(variant, stageNumber, "ket-qua"), persist: save,
+    }), "Chặng " + stageNumber);
     return;
   }
   show(stageMenu(variant, stageNumber, questions, state), "Chặng " + stageNumber);
 }
 
 window.addEventListener("hashchange", render);
+window.addEventListener("storage", (event) => {
+  if (event.key !== starredKey && event.key !== null) return;
+  starredIds = loadStars();
+  if (main.querySelector(".starred-page")) {
+    render();
+    return;
+  }
+  const count = main.querySelector(".star-count");
+  if (count) count.textContent = String(starredIds.size);
+  for (const star of main.querySelectorAll("[data-star]")) paintStar(star);
+});
 render();
