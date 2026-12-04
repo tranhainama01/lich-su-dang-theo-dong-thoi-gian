@@ -24,6 +24,16 @@ const variants = {
     firstEditionCount: 160,
     stageSize: 55,
   },
+  "dai-hoi-xiv": {
+    title: "Đại hội XIV",
+    description: "Một đề riêng về Đại hội XIV năm 2026, từ diễn biến và nhân sự đến các mục tiêu và đột phá trong Nghị quyết.",
+    file: "./questions-congress-xiv.json?v=1",
+    references: [
+      ["Nghị quyết Đại hội XIV", "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"],
+      ["Báo cáo về các văn kiện trình Đại hội XIV", "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html"],
+      ["Kết quả Đại hội và Hội nghị Trung ương lần thứ nhất khóa XIV", "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"],
+    ],
+  },
 };
 const main = document.getElementById("main");
 const brand = document.getElementById("brand");
@@ -244,10 +254,19 @@ function focusHeading(heading) {
   heading.focus({ preventScroll: true });
 }
 
-function sourcesPanel() {
+function sourcesPanel(references) {
   const details = el("details", "references");
   details.append(el("summary", "", "Tài liệu đối chiếu"));
   const list = el("ul");
+  if (references) {
+    for (const [title, url] of references) {
+      const item = el("li");
+      item.append(external(title, url));
+      list.append(item);
+    }
+    details.append(list);
+    return details;
+  }
   list.append(el("li", "", "GT19 — Giáo trình Lịch sử Đảng Cộng sản Việt Nam, hệ không chuyên, bản ghi Hà Nội, tháng 6/2019."));
   const hd = el("li");
   hd.append(
@@ -283,7 +302,7 @@ function dashboard(variant, stages) {
   star.setAttribute("aria-hidden", "true");
   markedLink.append(star, el("span", "", "Câu đã đánh dấu"), el("span", "star-count", String(starredIds.size)));
   view.append(markedLink);
-  if (variant !== "doi-goc-hoi") {
+  if (bank.notes) {
     const unscored = reviewQuestions(stages).length;
     hero.append(el("p", "grading-count", (totalQuestions - unscored) + " câu có đáp án đối chiếu · " + unscored + " câu cần lưu ý"));
     if (unscored) {
@@ -322,7 +341,7 @@ function dashboard(variant, stages) {
     row.append(link);
     list.append(row);
   });
-  view.append(title, list, sourcesPanel());
+  view.append(title, list, sourcesPanel(bank.references));
   return view;
 }
 

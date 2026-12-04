@@ -1,0 +1,992 @@
+[
+  {
+    "id": "XIV-period",
+    "prompt": "Đại hội XIV thực tế diễn ra trong khoảng thời gian nào, tính cả phiên trù bị?",
+    "options": [
+      "19–25/1/2026",
+      "19–23/1/2026",
+      "20–23/1/2026",
+      "21–25/1/2026"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Phần mở đầu Nghị quyết",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Phần mở đầu Nghị quyết",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Ngày 19/1 họp trù bị, ngày 20/1 khai mạc chính thức và chiều 23/1 bế mạc.",
+    "optionNotes": [
+      [
+        "Đây là lịch công bố ban đầu. Đại hội điều chỉnh chương trình và bế mạc sớm hơn."
+      ],
+      [
+        "Ngày 19/1 họp trù bị, ngày 20/1 khai mạc chính thức và chiều 23/1 bế mạc."
+      ],
+      [
+        "Khoảng này tính từ phiên khai mạc chính thức nên thiếu ngày trù bị 19/1."
+      ],
+      [
+        "Ngày 21/1 Đại hội đã thảo luận tại hội trường. Ngày 25/1 thuộc lịch dự kiến ban đầu."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-opening-date",
+    "prompt": "Phiên khai mạc chính thức của Đại hội XIV diễn ra vào sáng ngày nào?",
+    "options": [
+      "19/1/2026",
+      "21/1/2026",
+      "23/1/2026",
+      "20/1/2026"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Thông cáo phiên khai mạc Đại hội XIV",
+      "detail": "Ngày khai mạc và trình tự làm việc",
+      "url": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm"
+    },
+    "evidence": "Ngày khai mạc và trình tự làm việc",
+    "evidenceUrl": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm",
+    "explanation": "Mốc 20/1 dùng khi đề hỏi khai mạc chính thức. Mốc mở đầu toàn bộ Đại hội là 19/1.",
+    "optionNotes": [
+      [
+        "Ngày 19/1 là phiên trù bị, khi Đại hội thông qua các nội dung phục vụ tổ chức và làm việc."
+      ],
+      [
+        "Ngày này Đại hội đã chuyển sang thảo luận và điều chỉnh thời gian làm việc."
+      ],
+      [
+        "Sáng 23/1 họp Trung ương lần thứ nhất khóa XIV. Đại hội bế mạc vào buổi chiều."
+      ],
+      [
+        "Mốc 20/1 dùng khi đề hỏi khai mạc chính thức. Mốc mở đầu toàn bộ Đại hội là 19/1."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-venue",
+    "prompt": "Đại hội XIV họp tại địa điểm nào ở Hà Nội?",
+    "options": [
+      "Trung tâm Hội nghị Quốc gia",
+      "Nhà Quốc hội",
+      "Trụ sở Trung ương Đảng",
+      "Nhà hát Lớn Hà Nội"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Thông cáo phiên khai mạc Đại hội XIV",
+      "detail": "Địa điểm tổ chức",
+      "url": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm"
+    },
+    "evidence": "Địa điểm tổ chức",
+    "evidenceUrl": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm",
+    "explanation": "Cả phiên khai mạc và phiên bế mạc đều diễn ra tại đây.",
+    "optionNotes": [
+      [
+        "Cả phiên khai mạc và phiên bế mạc đều diễn ra tại đây."
+      ],
+      [
+        "Đây là nơi tổ chức các kỳ họp Quốc hội. Đại hội XIV họp tại một trung tâm hội nghị."
+      ],
+      [
+        "Địa điểm này gắn với Hội nghị Trung ương lần thứ nhất khóa XIV sáng 23/1."
+      ],
+      [
+        "Địa điểm này gắn với kỳ họp đầu tiên của Quốc hội khóa I năm 1946."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-delegates",
+    "prompt": "Theo thông cáo khai mạc, Đại hội XIV có bao nhiêu đại biểu dự Đại hội?",
+    "options": [
+      "1.070 đại biểu",
+      "1.385 đại biểu",
+      "1.586 đại biểu",
+      "1.789 đại biểu"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Thông cáo phiên khai mạc Đại hội XIV",
+      "detail": "Số đại biểu và thành phần tham dự",
+      "url": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm"
+    },
+    "evidence": "Số đại biểu và thành phần tham dự",
+    "evidenceUrl": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm",
+    "explanation": "Tổng số gồm 163 đại biểu đương nhiên, 353 đại biểu được bầu và 1.070 đại biểu được chỉ định.",
+    "optionNotes": [
+      [
+        "Đây là số đại biểu được chỉ định, một bộ phận trong tổng số đại biểu."
+      ],
+      [
+        "Con số này không khớp tổng ba nhóm đại biểu đương nhiên, được bầu và được chỉ định."
+      ],
+      [
+        "Tổng số gồm 163 đại biểu đương nhiên, 353 đại biểu được bầu và 1.070 đại biểu được chỉ định."
+      ],
+      [
+        "Thông cáo nêu khách mời theo nhóm riêng, còn số đại biểu dự Đại hội là 1.586."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-opening-speaker",
+    "prompt": "Ai thay mặt Đoàn Chủ tịch trình bày diễn văn khai mạc Đại hội XIV?",
+    "options": [
+      "Phạm Minh Chính",
+      "Lương Cường",
+      "Tô Lâm",
+      "Trần Cẩm Tú"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Thông cáo phiên khai mạc Đại hội XIV",
+      "detail": "Điều hành và trình bày tại phiên khai mạc",
+      "url": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm"
+    },
+    "evidence": "Điều hành và trình bày tại phiên khai mạc",
+    "evidenceUrl": "https://baochinhphu.vn/thong-cao-bao-chi-phien-khai-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260120172530052.htm",
+    "explanation": "Chủ tịch nước Lương Cường trình bày diễn văn mở đầu phiên khai mạc chính thức.",
+    "optionNotes": [
+      [
+        "Ông thay mặt Đoàn Chủ tịch điều hành phiên khai mạc."
+      ],
+      [
+        "Chủ tịch nước Lương Cường trình bày diễn văn mở đầu phiên khai mạc chính thức."
+      ],
+      [
+        "Ông trình bày báo cáo về các văn kiện trình Đại hội và đọc diễn văn bế mạc."
+      ],
+      [
+        "Ông trình bày báo cáo kiểm điểm của Ban Chấp hành Trung ương khóa XIII."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-motto",
+    "prompt": "Phương châm của Đại hội XIV gồm những nội dung nào, theo đúng thứ tự?",
+    "options": [
+      "Đoàn kết – Kỷ cương – Dân chủ – Đột phá – Phát triển",
+      "Đoàn kết – Dân chủ – Kỷ cương – Đổi mới – Phát triển",
+      "Đoàn kết – Dân chủ – Kỷ cương – Đột phá – Phát triển",
+      "Đoàn kết – Dân chủ – Đột phá – Kỷ cương – Phát triển"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Báo cáo về các văn kiện trình Đại hội XIV",
+      "detail": "Phương châm của Đại hội",
+      "url": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html"
+    },
+    "evidence": "Phương châm của Đại hội",
+    "evidenceUrl": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html",
+    "explanation": "Năm vế kết thúc bằng cặp Đột phá và Phát triển.",
+    "optionNotes": [
+      [
+        "Dân chủ đứng trước Kỷ cương trong thứ tự được công bố."
+      ],
+      [
+        "Từ ở vị trí thứ tư là Đột phá, dù Đổi mới xuất hiện ở nhiều nội dung khác của văn kiện."
+      ],
+      [
+        "Năm vế kết thúc bằng cặp Đột phá và Phát triển."
+      ],
+      [
+        "Kỷ cương đi trước Đột phá trong phương châm của kỳ Đại hội."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-central-election",
+    "prompt": "Cơ quan nào do Đại hội XIV trực tiếp bầu?",
+    "options": [
+      "Ban Chấp hành Trung ương khóa XIV",
+      "Bộ Chính trị khóa XIV",
+      "Ban Bí thư khóa XIV",
+      "Ủy ban Kiểm tra Trung ương khóa XIV"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Kết quả Đại hội XIV và Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Trình tự bầu nhân sự khóa XIV",
+      "url": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"
+    },
+    "evidence": "Trình tự bầu nhân sự khóa XIV",
+    "evidenceUrl": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html",
+    "explanation": "Các đại biểu Đại hội bỏ phiếu bầu Trung ương vào ngày 22/1, rồi Trung ương khóa mới họp phiên đầu.",
+    "optionNotes": [
+      [
+        "Các đại biểu Đại hội bỏ phiếu bầu Trung ương vào ngày 22/1, rồi Trung ương khóa mới họp phiên đầu."
+      ],
+      [
+        "Trung ương khóa XIV bầu Bộ Chính trị tại Hội nghị lần thứ nhất."
+      ],
+      [
+        "Các thành viên do Trung ương bầu tại hội nghị đầu khóa và do Bộ Chính trị phân công theo cơ cấu."
+      ],
+      [
+        "Ủy ban do Ban Chấp hành Trung ương khóa XIV bầu tại hội nghị đầu khóa."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-central-size",
+    "prompt": "Đại hội XIV bầu Ban Chấp hành Trung ương khóa XIV gồm bao nhiêu ủy viên chính thức và dự khuyết?",
+    "options": [
+      "160 chính thức và 40 dự khuyết",
+      "180 chính thức và 19 dự khuyết",
+      "200 chính thức và 20 dự khuyết",
+      "180 chính thức và 20 dự khuyết"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục VI · Kết quả bầu Ban Chấp hành Trung ương",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục VI · Kết quả bầu Ban Chấp hành Trung ương",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Tổng số 200 ủy viên gồm hai nhóm này. Nên nhớ cơ cấu 180 cộng 20 cùng với con số tổng.",
+    "optionNotes": [
+      [
+        "Cặp này cũng cộng thành 200 nhưng sai cơ cấu của kết quả bầu cử."
+      ],
+      [
+        "19 là số thành viên Bộ Chính trị được bầu ở hội nghị đầu khóa."
+      ],
+      [
+        "200 là tổng của cả hai nhóm, nên cách tính này đếm nhóm dự khuyết thêm một lần."
+      ],
+      [
+        "Tổng số 200 ủy viên gồm hai nhóm này. Nên nhớ cơ cấu 180 cộng 20 cùng với con số tổng."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-general-secretary",
+    "prompt": "Ai được bầu giữ chức Tổng Bí thư Ban Chấp hành Trung ương khóa XIV tại hội nghị đầu khóa?",
+    "options": [
+      "Trần Cẩm Tú",
+      "Tô Lâm",
+      "Trần Sỹ Thanh",
+      "Trần Thanh Mẫn"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Kết quả Đại hội XIV và Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Kết quả Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "url": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"
+    },
+    "evidence": "Kết quả Hội nghị Trung ương lần thứ nhất khóa XIV",
+    "evidenceUrl": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html",
+    "explanation": "Ông giữ chức Tổng Bí thư cuối khóa XIII và được Ban Chấp hành Trung ương khóa XIV bầu tiếp tục đảm nhiệm.",
+    "optionNotes": [
+      [
+        "Ông tiếp tục giữ chức Thường trực Ban Bí thư khi khóa XIV bắt đầu."
+      ],
+      [
+        "Ông giữ chức Tổng Bí thư cuối khóa XIII và được Ban Chấp hành Trung ương khóa XIV bầu tiếp tục đảm nhiệm."
+      ],
+      [
+        "Trung ương bầu ông giữ chức Chủ nhiệm Ủy ban Kiểm tra Trung ương khóa XIV."
+      ],
+      [
+        "Ông thay mặt Đoàn Chủ tịch báo cáo kết quả bầu nhân sự tại phiên bế mạc."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-selector",
+    "prompt": "Việc bầu Tổng Bí thư khóa XIV diễn ra ở bước nào trong trình tự nhân sự?",
+    "options": [
+      "Phiên trù bị ngày 19/1 của Đại hội",
+      "Phiên Đại hội bỏ phiếu bầu Trung ương ngày 22/1",
+      "Hội nghị lần thứ nhất của Ban Chấp hành Trung ương khóa XIV",
+      "Phiên Đại hội biểu quyết Nghị quyết chiều 23/1"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Kết quả Đại hội XIV và Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Phân biệt Đại hội và Hội nghị Trung ương",
+      "url": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"
+    },
+    "evidence": "Phân biệt Đại hội và Hội nghị Trung ương",
+    "evidenceUrl": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html",
+    "explanation": "Sáng 23/1, Trung ương khóa XIV họp và bầu Tổng Bí thư. Kết quả được công bố tại phiên bế mạc.",
+    "optionNotes": [
+      [
+        "Phiên trù bị tập trung vào công tác tổ chức, chương trình và tư cách đại biểu."
+      ],
+      [
+        "Ngày này đại biểu bầu Ban Chấp hành Trung ương, tạo cơ sở cho cuộc họp của Trung ương khóa mới."
+      ],
+      [
+        "Sáng 23/1, Trung ương khóa XIV họp và bầu Tổng Bí thư. Kết quả được công bố tại phiên bế mạc."
+      ],
+      [
+        "Phiên này nghe công bố kết quả nhân sự và biểu quyết thông qua Nghị quyết."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-politburo-size",
+    "prompt": "Bộ Chính trị khóa XIV có bao nhiêu thành viên khi được bầu tại Hội nghị Trung ương lần thứ nhất?",
+    "options": [
+      "19",
+      "13",
+      "20",
+      "23"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Kết quả Đại hội XIV và Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Quy mô các cơ quan được kiện toàn đầu khóa",
+      "url": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"
+    },
+    "evidence": "Quy mô các cơ quan được kiện toàn đầu khóa",
+    "evidenceUrl": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html",
+    "explanation": "Đây là số Ủy viên Bộ Chính trị được Trung ương bầu tại hội nghị đầu khóa.",
+    "optionNotes": [
+      [
+        "Đây là số Ủy viên Bộ Chính trị được Trung ương bầu tại hội nghị đầu khóa."
+      ],
+      [
+        "Đây là số thành viên Ban Bí thư theo cơ cấu được Trung ương thông qua."
+      ],
+      [
+        "Đây là số Ủy viên dự khuyết Ban Chấp hành Trung ương do Đại hội bầu."
+      ],
+      [
+        "Đây là số thành viên Ủy ban Kiểm tra Trung ương được bầu tại hội nghị đầu khóa."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-inspection",
+    "prompt": "Ai được Ban Chấp hành Trung ương khóa XIV bầu giữ chức Chủ nhiệm Ủy ban Kiểm tra Trung ương tại hội nghị đầu khóa?",
+    "options": [
+      "Trần Cẩm Tú",
+      "Trần Thanh Mẫn",
+      "Lê Minh Hưng",
+      "Trần Sỹ Thanh"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Kết quả Đại hội XIV và Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Nhân sự Ủy ban Kiểm tra Trung ương khóa XIV",
+      "url": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"
+    },
+    "evidence": "Nhân sự Ủy ban Kiểm tra Trung ương khóa XIV",
+    "evidenceUrl": "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html",
+    "explanation": "Hội nghị bầu cả Ủy ban Kiểm tra Trung ương và người đứng đầu ủy ban.",
+    "optionNotes": [
+      [
+        "Ông giữ chức Thường trực Ban Bí thư khóa XIV."
+      ],
+      [
+        "Ông báo cáo kết quả bầu các cơ quan lãnh đạo và kiểm tra tại phiên bế mạc."
+      ],
+      [
+        "Ông có tên trong Bộ Chính trị khóa XIV. Chức Chủ nhiệm Ủy ban Kiểm tra thuộc một nhân sự khác."
+      ],
+      [
+        "Hội nghị bầu cả Ủy ban Kiểm tra Trung ương và người đứng đầu ủy ban."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-doi-moi-years",
+    "prompt": "Đại hội XIV thông qua báo cáo tổng kết những vấn đề lý luận và thực tiễn của bao nhiêu năm Đổi mới?",
+    "options": [
+      "30 năm",
+      "40 năm",
+      "35 năm",
+      "15 năm"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục I và III · Tổng kết Đổi mới",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục I và III · Tổng kết Đổi mới",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Khoảng thời gian được tổng kết tính từ Đại hội VI năm 1986 đến Đại hội XIV năm 2026.",
+    "optionNotes": [
+      [
+        "Mốc 30 năm gắn với Đại hội XII năm 2016, tính từ khi mở đầu Đổi mới năm 1986."
+      ],
+      [
+        "Khoảng thời gian được tổng kết tính từ Đại hội VI năm 1986 đến Đại hội XIV năm 2026."
+      ],
+      [
+        "Đây là độ dài từ 1986 đến Đại hội XIII năm 2021."
+      ],
+      [
+        "Đây là số năm được tổng kết trong báo cáo về thi hành Điều lệ Đảng, từ 2011 đến 2025."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-charter",
+    "prompt": "Đại hội XIV quyết định thế nào sau khi xem xét báo cáo 15 năm thi hành Điều lệ Đảng?",
+    "options": [
+      "Thông qua báo cáo và thay Điều lệ ngay tại Đại hội",
+      "Chỉ sửa Điều lệ và hoãn toàn bộ báo cáo tổng kết",
+      "Thông qua báo cáo và giữ Điều lệ hiện hành",
+      "Giao Quốc hội sửa Điều lệ trong năm 2026"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục IV · Điều lệ Đảng",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục IV · Điều lệ Đảng",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Đại hội giao Trung ương khóa XIV nghiên cứu từ đầu nhiệm kỳ, hướng tới trình đề xuất tại Đại hội XV.",
+    "optionNotes": [
+      [
+        "Nghị quyết ghi nhận báo cáo tổng kết, còn Điều lệ hiện hành tiếp tục được áp dụng."
+      ],
+      [
+        "Đại hội thông qua báo cáo và giao nghiên cứu, tổng kết thêm để chuẩn bị đề xuất sau."
+      ],
+      [
+        "Đại hội giao Trung ương khóa XIV nghiên cứu từ đầu nhiệm kỳ, hướng tới trình đề xuất tại Đại hội XV."
+      ],
+      [
+        "Điều lệ là văn bản tổ chức của Đảng. Nghị quyết giao nhiệm vụ nghiên cứu cho Ban Chấp hành Trung ương."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-charter-next",
+    "prompt": "Theo Nghị quyết Đại hội XIV, đề xuất sửa đổi Điều lệ được chuẩn bị để trình cùng đề xuất sửa đổi văn kiện nào tại Đại hội XV?",
+    "options": [
+      "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội",
+      "Báo cáo kiểm điểm của Ban Chấp hành Trung ương khóa XIII",
+      "Chương trình hành động thực hiện Nghị quyết Đại hội XIV",
+      "Hiến pháp năm 2013"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục IV · Định hướng chuẩn bị văn kiện cho Đại hội XV",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục IV · Định hướng chuẩn bị văn kiện cho Đại hội XV",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Nghị quyết gắn việc chuẩn bị cả Cương lĩnh và Điều lệ với dịp 100 năm thành lập Đảng.",
+    "optionNotes": [
+      [
+        "Nghị quyết gắn việc chuẩn bị cả Cương lĩnh và Điều lệ với dịp 100 năm thành lập Đảng."
+      ],
+      [
+        "Báo cáo kiểm điểm khóa XIII đã được Đại hội XIV thông qua ở mục V."
+      ],
+      [
+        "Đây là văn bản cụ thể hóa các nhiệm vụ trong nhiệm kỳ mới, khác với Cương lĩnh."
+      ],
+      [
+        "Nội dung đang được hỏi là hai văn kiện của Đảng được định hướng nghiên cứu để trình Đại hội XV."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-milestones",
+    "prompt": "Vì sao Đại hội XIV nhấn mạnh hai mốc 2030 và 2045?",
+    "options": [
+      "2030 tròn 100 năm thành lập nước, 2045 tròn 100 năm thành lập Đảng",
+      "2030 tròn 50 năm Đổi mới, 2045 tròn 100 năm thành lập nước",
+      "2030 tròn 100 năm thành lập Đảng, 2045 tròn 50 năm thống nhất",
+      "2030 tròn 100 năm thành lập Đảng, 2045 tròn 100 năm thành lập nước"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Báo cáo về các văn kiện trình Đại hội XIV",
+      "detail": "Hai dấu mốc 100 năm",
+      "url": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html"
+    },
+    "evidence": "Hai dấu mốc 100 năm",
+    "evidenceUrl": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html",
+    "explanation": "Hai mốc kỷ niệm gắn với hai cấp độ mục tiêu phát triển khác nhau trong văn kiện.",
+    "optionNotes": [
+      [
+        "Cặp này đảo mốc. Đảng thành lập năm 1930, còn nước Việt Nam Dân chủ Cộng hòa ra đời năm 1945."
+      ],
+      [
+        "Đổi mới bắt đầu năm 1986 nên 50 năm sẽ là 2036. Mốc 2045 gắn với năm 1945."
+      ],
+      [
+        "Năm 2025 đánh dấu 50 năm kể từ 1975. Mốc 2045 tính từ ngày thành lập nước năm 1945."
+      ],
+      [
+        "Hai mốc kỷ niệm gắn với hai cấp độ mục tiêu phát triển khác nhau trong văn kiện."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-target-2030",
+    "prompt": "Đến năm 2030, Đại hội XIV đặt mục tiêu Việt Nam đạt trình độ phát triển nào?",
+    "options": [
+      "Nước phát triển, thu nhập cao",
+      "Nước đang phát triển, có công nghiệp hiện đại và thu nhập trung bình cao",
+      "Nước đang phát triển có thu nhập trung bình thấp",
+      "Nước có thu nhập cao, không đặt mục tiêu về trình độ công nghiệp"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.2 · Mục tiêu tổng quát",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.2 · Mục tiêu tổng quát",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Năm 2030 gắn với hiện đại hóa công nghiệp và nhóm thu nhập trung bình cao.",
+    "optionNotes": [
+      [
+        "Đây là tầm nhìn năm 2045, xa hơn mục tiêu 2030."
+      ],
+      [
+        "Năm 2030 gắn với hiện đại hóa công nghiệp và nhóm thu nhập trung bình cao."
+      ],
+      [
+        "Đây là mức thu nhập thấp hơn mục tiêu nghị quyết đề ra cho năm 2030."
+      ],
+      [
+        "Phương án này vừa chuyển sớm mốc thu nhập cao, vừa bỏ nội dung về công nghiệp hiện đại của mục tiêu 2030."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-target-2045",
+    "prompt": "Tầm nhìn đến năm 2045 trong Nghị quyết Đại hội XIV xác định Việt Nam trở thành nước như thế nào?",
+    "options": [
+      "Nước phát triển, thu nhập cao",
+      "Nước đang phát triển, thu nhập trung bình cao",
+      "Nước đang phát triển, thu nhập trung bình thấp",
+      "Nước thu nhập cao, không xác định mức phát triển"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.2 · Tầm nhìn phát triển",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.2 · Tầm nhìn phát triển",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Đây là mức phát triển được đặt cho dịp 100 năm thành lập nước.",
+    "optionNotes": [
+      [
+        "Đây là mức phát triển được đặt cho dịp 100 năm thành lập nước."
+      ],
+      [
+        "Đây là cấu phần của mục tiêu 2030, trước mốc tầm nhìn dài hạn."
+      ],
+      [
+        "Mức này thấp hơn cả mục tiêu trung hạn của nghị quyết."
+      ],
+      [
+        "Nghị quyết gắn thu nhập cao với mục tiêu trở thành nước phát triển."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-gdp-growth",
+    "prompt": "Mục tiêu tăng trưởng GDP bình quân giai đoạn 2026–2030 được Nghị quyết Đại hội XIV đặt ở mức nào?",
+    "options": [
+      "Khoảng 8,5%/năm",
+      "Khoảng 9%/năm",
+      "Từ 10%/năm trở lên",
+      "Đúng 10% cho cả giai đoạn 5 năm"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.3 · Các chỉ tiêu kinh tế 2026–2030",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.3 · Các chỉ tiêu kinh tế 2026–2030",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Đây là mục tiêu bình quân của cả giai đoạn 5 năm.",
+    "optionNotes": [
+      [
+        "8,5% gắn với chỉ tiêu tăng năng suất lao động, một đại lượng khác với GDP."
+      ],
+      [
+        "9% thấp hơn ngưỡng tăng trưởng bình quân mà Nghị quyết đặt ra."
+      ],
+      [
+        "Đây là mục tiêu bình quân của cả giai đoạn 5 năm."
+      ],
+      [
+        "Mức 10% được tính bình quân theo năm và là ngưỡng phấn đấu tối thiểu."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-income",
+    "prompt": "Đến năm 2030, Nghị quyết Đại hội XIV đặt mục tiêu GDP bình quân đầu người khoảng bao nhiêu?",
+    "options": [
+      "5.000 USD",
+      "7.500 USD",
+      "10.000 USD",
+      "8.500 USD"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.3 · GDP bình quân đầu người",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.3 · GDP bình quân đầu người",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Đây là mục tiêu về quy mô GDP tính trên mỗi người dân vào năm 2030, khác với tốc độ tăng GDP của cả nền kinh tế.",
+    "optionNotes": [
+      [
+        "Mức này thấp hơn đáng kể chỉ tiêu bình quân đầu người đến cuối giai đoạn 2026–2030."
+      ],
+      [
+        "Phương án gần về số nhưng chênh 1.000 USD so với mục tiêu được ghi."
+      ],
+      [
+        "Số 10 trong văn kiện gắn với ngưỡng tăng trưởng GDP bình quân theo năm, không phải mức GDP bình quân đầu người 10.000 USD."
+      ],
+      [
+        "Đây là mục tiêu về quy mô GDP tính trên mỗi người dân vào năm 2030, khác với tốc độ tăng GDP của cả nền kinh tế."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-digital-share",
+    "prompt": "Đại hội XIV đặt mục tiêu tỷ trọng kinh tế số đạt khoảng bao nhiêu phần trăm GDP vào năm 2030?",
+    "options": [
+      "28% GDP",
+      "30% GDP",
+      "40% GDP",
+      "55% GDP"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.3 · Cơ cấu GDP",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.3 · Cơ cấu GDP",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Kinh tế số là một chỉ tiêu riêng trong cơ cấu GDP, thường được hỏi cùng mốc 28% của chế biến, chế tạo.",
+    "optionNotes": [
+      [
+        "28% là chỉ tiêu dành cho công nghiệp chế biến, chế tạo."
+      ],
+      [
+        "Kinh tế số là một chỉ tiêu riêng trong cơ cấu GDP, thường được hỏi cùng mốc 28% của chế biến, chế tạo."
+      ],
+      [
+        "40% gắn với tổng vốn đầu tư toàn xã hội bình quân 5 năm."
+      ],
+      [
+        "Trên 55% gắn với đóng góp của năng suất các nhân tố tổng hợp vào tăng trưởng kinh tế, khác với tỷ trọng trong GDP."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-social-targets",
+    "prompt": "Cặp chỉ tiêu xã hội nào được Nghị quyết Đại hội XIV đặt ra cho giai đoạn đến năm 2030?",
+    "options": [
+      "HDI khoảng 0,8 và tuổi thọ trung bình 68 tuổi",
+      "HDI khoảng 0,75 và tuổi thọ trung bình khoảng 75,5 tuổi",
+      "HDI khoảng 0,8 và tuổi thọ trung bình khoảng 75,5 tuổi",
+      "HDI khoảng 0,85 và tuổi thọ trung bình 80 tuổi"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.3 · Chỉ tiêu xã hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.3 · Chỉ tiêu xã hội",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Cần tách tuổi thọ trung bình 75,5 tuổi với số năm sống khỏe mạnh tối thiểu 68.",
+    "optionNotes": [
+      [
+        "68 năm là mức tối thiểu của thời gian sống khỏe mạnh, khác với tuổi thọ trung bình."
+      ],
+      [
+        "Tuổi thọ đúng nhưng HDI trong Nghị quyết là khoảng 0,8."
+      ],
+      [
+        "Cần tách tuổi thọ trung bình 75,5 tuổi với số năm sống khỏe mạnh tối thiểu 68."
+      ],
+      [
+        "Hai mức này đều cao hơn chỉ tiêu được nêu trong Nghị quyết."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-architecture",
+    "prompt": "Văn kiện Đại hội XIV xác định bao nhiêu định hướng lớn, nhiệm vụ trọng tâm và đột phá chiến lược theo đúng thứ tự đó?",
+    "options": [
+      "12 định hướng, 6 nhiệm vụ, 3 đột phá",
+      "6 định hướng, 12 nhiệm vụ, 3 đột phá",
+      "12 định hướng, 3 nhiệm vụ, 6 đột phá",
+      "5 định hướng, 6 nhiệm vụ, 3 đột phá"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Báo cáo về các văn kiện trình Đại hội XIV",
+      "detail": "Cấu trúc Báo cáo chính trị",
+      "url": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html"
+    },
+    "evidence": "Cấu trúc Báo cáo chính trị",
+    "evidenceUrl": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/dai-hoi-dang/lan-thu-xiv/bao-cao-ve-cac-van-kien-trinh-dai-hoi-xiv-dang-cong-san-viet-nam.html",
+    "explanation": "Có thể nhớ 12–6–3. Định hướng rộng nhất, nhiệm vụ trọng tâm hẹp hơn và đột phá tập trung vào ba nhóm.",
+    "optionNotes": [
+      [
+        "Có thể nhớ 12–6–3. Định hướng rộng nhất, nhiệm vụ trọng tâm hẹp hơn và đột phá tập trung vào ba nhóm."
+      ],
+      [
+        "Phương án này đảo số lượng của định hướng và nhiệm vụ trọng tâm."
+      ],
+      [
+        "Phương án này đảo số lượng giữa nhiệm vụ trọng tâm và đột phá chiến lược."
+      ],
+      [
+        "5 là số quan điểm chỉ đạo trong phần định hướng phát triển của Nghị quyết, khác số định hướng lớn."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-breakthroughs",
+    "prompt": "Nhóm nào tóm tắt đúng ba đột phá chiến lược của Đại hội XIV?",
+    "options": [
+      "Quốc phòng, an ninh và đối ngoại",
+      "Tăng GDP, tăng GDP/người và tăng tỷ trọng kinh tế số",
+      "Công nghiệp chế tạo, kinh tế số và đô thị hóa",
+      "Thể chế phát triển, chất lượng nguồn nhân lực và kết cấu hạ tầng"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.5 · Ba đột phá chiến lược",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.5 · Ba đột phá chiến lược",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Ba nhóm đột phá lần lượt giải quyết môi trường phát triển, chất lượng con người và điều kiện hạ tầng.",
+    "optionNotes": [
+      [
+        "Đây là những lĩnh vực trọng yếu trong Nghị quyết, nhưng thuộc nhóm nhiệm vụ khác."
+      ],
+      [
+        "Đây là các chỉ tiêu kinh tế, không phải ba nhóm đột phá được sắp xếp trong Nghị quyết."
+      ],
+      [
+        "Đây là những lĩnh vực gắn với các chỉ tiêu hoặc định hướng cụ thể."
+      ],
+      [
+        "Ba nhóm đột phá lần lượt giải quyết môi trường phát triển, chất lượng con người và điều kiện hạ tầng."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-institutions",
+    "prompt": "Trao thêm thẩm quyền cho địa phương đi cùng tự chủ và trách nhiệm giải trình thuộc nhóm đột phá nào?",
+    "options": [
+      "Phát triển nguồn nhân lực",
+      "Thể chế phát triển",
+      "Xây dựng kết cấu hạ tầng",
+      "Chỉ tiêu đô thị hóa"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.5 · Đột phá về thể chế",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.5 · Đột phá về thể chế",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Phân cấp, phân quyền và phát huy trách nhiệm của địa phương là cách đổi mới quản trị trong đột phá thể chế.",
+    "optionNotes": [
+      [
+        "Đột phá này tập trung vào cơ cấu, chất lượng nhân lực và công tác cán bộ."
+      ],
+      [
+        "Phân cấp, phân quyền và phát huy trách nhiệm của địa phương là cách đổi mới quản trị trong đột phá thể chế."
+      ],
+      [
+        "Nhóm này tập trung vào giao thông, hạ tầng công nghệ và các hạ tầng kinh tế – xã hội khác."
+      ],
+      [
+        "Đô thị hóa là chỉ tiêu theo dõi phát triển, không phải cơ chế phân định thẩm quyền."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-talent",
+    "prompt": "Thu hút, trọng dụng nhân tài và đổi mới đánh giá cán bộ được nêu rõ trong nhóm đột phá nào?",
+    "options": [
+      "Chuyển đổi cơ cấu và nâng cao chất lượng nguồn nhân lực",
+      "Phát triển kết cấu hạ tầng giao thông",
+      "Phân cấp, phân quyền trong quản trị địa phương",
+      "Nâng tỷ trọng kinh tế số trong GDP"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.5 · Đột phá về nguồn nhân lực",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.5 · Đột phá về nguồn nhân lực",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Nhóm này đặt trọng tâm vào con người, cả đào tạo nhân lực lẫn cách tuyển chọn, đánh giá và sử dụng cán bộ.",
+    "optionNotes": [
+      [
+        "Nhóm này đặt trọng tâm vào con người, cả đào tạo nhân lực lẫn cách tuyển chọn, đánh giá và sử dụng cán bộ."
+      ],
+      [
+        "Đây là một nội dung trọng tâm của đột phá về hạ tầng."
+      ],
+      [
+        "Đây là nội dung của đột phá thể chế, xử lý quan hệ thẩm quyền giữa các cấp."
+      ],
+      [
+        "Đây là chỉ tiêu kinh tế, khác với biện pháp phát triển đội ngũ."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-growth-drivers",
+    "prompt": "Văn kiện Đại hội XIV xác định nhóm yếu tố nào là động lực chính của mô hình tăng trưởng mới?",
+    "options": [
+      "Khai thác tài nguyên và mở rộng lao động giá rẻ",
+      "Mở rộng tín dụng và tăng chi tiêu công",
+      "Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số",
+      "Chỉ tăng vốn đầu tư và mở rộng quy mô sản xuất"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.1 và II.5 · Mô hình tăng trưởng mới",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.1 và II.5 · Mô hình tăng trưởng mới",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Nhóm này gắn với nâng năng suất, hình thành lực lượng sản xuất mới và tăng sức cạnh tranh.",
+    "optionNotes": [
+      [
+        "Hai yếu tố này không phản ánh trọng tâm nâng năng suất, chất lượng và giá trị gia tăng của mô hình mới."
+      ],
+      [
+        "Đây có thể là công cụ chính sách. Nghị quyết gọi tên một nhóm động lực dài hạn khác."
+      ],
+      [
+        "Nhóm này gắn với nâng năng suất, hình thành lực lượng sản xuất mới và tăng sức cạnh tranh."
+      ],
+      [
+        "Mô hình mới chú trọng cả chất lượng và năng suất, vượt ra ngoài việc tăng quy mô đơn thuần."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-private-sector",
+    "prompt": "Đại hội XIV mô tả vị trí của kinh tế tư nhân trong nền kinh tế như thế nào?",
+    "options": [
+      "Giữ vai trò chủ đạo trong nền kinh tế",
+      "Một trong những động lực quan trọng nhất",
+      "Chỉ bổ trợ cho công nghiệp nặng thuộc khu vực nhà nước",
+      "Chỉ làm nhiệm vụ phân phối hàng tiêu dùng"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.1 và II.5 · Vai trò các khu vực kinh tế",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.1 và II.5 · Vai trò các khu vực kinh tế",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Cụm này nói về sức thúc đẩy của kinh tế tư nhân. Vai trò chủ đạo là cách diễn đạt dành cho kinh tế nhà nước.",
+    "optionNotes": [
+      [
+        "Nghị quyết dùng vai trò chủ đạo khi nói về kinh tế nhà nước."
+      ],
+      [
+        "Cụm này nói về sức thúc đẩy của kinh tế tư nhân. Vai trò chủ đạo là cách diễn đạt dành cho kinh tế nhà nước."
+      ],
+      [
+        "Văn kiện đề cập phát triển khu vực tư nhân trên phạm vi nền kinh tế, rộng hơn vai trò bổ trợ một ngành."
+      ],
+      [
+        "Định hướng thúc đẩy khu vực tư nhân rộng hơn nhiều, gồm sản xuất, đổi mới và phát triển doanh nghiệp."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-technology",
+    "prompt": "Khi nêu các công nghệ chiến lược ưu tiên, Nghị quyết Đại hội XIV nhấn mạnh cặp lĩnh vực nào?",
+    "options": [
+      "Chip bán dẫn và trí tuệ nhân tạo",
+      "Điện gió và điện mặt trời",
+      "Thương mại điện tử và thanh toán số",
+      "Cơ khí nông nghiệp và chế biến thực phẩm"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Nghị quyết Đại hội XIV",
+      "detail": "Mục II.5 · Nhiệm vụ trọng tâm về công nghệ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Mục II.5 · Nhiệm vụ trọng tâm về công nghệ",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm",
+    "explanation": "Nghị quyết nêu cặp này trong nhiệm vụ về khoa học, công nghệ và lực lượng sản xuất mới.",
+    "optionNotes": [
+      [
+        "Nghị quyết nêu cặp này trong nhiệm vụ về khoa học, công nghệ và lực lượng sản xuất mới."
+      ],
+      [
+        "Cặp này thuộc lĩnh vực chuyển đổi năng lượng, khác hai công nghệ được gọi tên trong câu hỏi."
+      ],
+      [
+        "Đây là những ứng dụng kinh tế số, trong khi văn kiện nêu trọng tâm công nghệ ở tầng sản xuất và phát triển công nghệ chiến lược."
+      ],
+      [
+        "Đây là các lĩnh vực ứng dụng và sản xuất quan trọng nhưng không phải cặp công nghệ được nhấn mạnh ở đoạn này."
+      ]
+    ]
+  },
+  {
+    "id": "XIV-action",
+    "prompt": "Chương trình hành động của Ban Chấp hành Trung ương thực hiện Nghị quyết Đại hội XIV có chức năng gì?",
+    "options": [
+      "Chỉ tổng kết kết quả nhiệm kỳ XIII",
+      "Chỉ công bố các chỉ tiêu để địa phương tự xác định trách nhiệm",
+      "Thay thế Nghị quyết bằng một danh mục dự án đầu tư",
+      "Cụ thể hóa mục tiêu thành nhiệm vụ, phân công, tiến độ và nguồn lực thực hiện"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Chương trình hành động thực hiện Nghị quyết Đại hội XIV",
+      "detail": "Phần I · Mục đích, yêu cầu của Chương trình hành động",
+      "url": "https://xaydungchinhsach.chinhphu.vn/chuong-trinh-hanh-dong-cua-bch-trung-uong-dang-thuc-hien-nghi-quyet-dai-hoi-xiv-cua-dang-119260206223917365.htm"
+    },
+    "evidence": "Phần I · Mục đích, yêu cầu của Chương trình hành động",
+    "evidenceUrl": "https://xaydungchinhsach.chinhphu.vn/chuong-trinh-hanh-dong-cua-bch-trung-uong-dang-thuc-hien-nghi-quyet-dai-hoi-xiv-cua-dang-119260206223917365.htm",
+    "explanation": "Văn bản làm rõ việc cần làm, cơ quan đảm nhiệm và điều kiện triển khai để thực hiện Nghị quyết.",
+    "optionNotes": [
+      [
+        "Đánh giá nhiệm kỳ trước là nội dung của báo cáo và Nghị quyết. Chương trình hành động hướng vào triển khai nhiệm kỳ mới."
+      ],
+      [
+        "Chương trình đi xa hơn việc công bố chỉ tiêu bằng phân công và xác định điều kiện thực hiện."
+      ],
+      [
+        "Chương trình bám sát Nghị quyết, bao gồm cả nhiệm vụ chính sách và dự án."
+      ],
+      [
+        "Văn bản làm rõ việc cần làm, cơ quan đảm nhiệm và điều kiện triển khai để thực hiện Nghị quyết."
+      ]
+    ]
+  }
+]
