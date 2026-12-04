@@ -170,6 +170,10 @@ h1[tabindex]:focus, h2[tabindex]:focus { outline: none; }
 .feedback p { margin-top: 6px; font-size: .91rem; }
 .feedback .evidence { color: var(--muted); font-size: .85rem; }
 .source-discrepancy { background: var(--sand); border-radius: 8px; padding: 10px; }
+.origin-question { margin-top: .85rem; padding: 0 .75rem .7rem; border: 1px solid #c8d9c7; border-radius: 9px; background: var(--white); }
+.origin-question summary { display: list-item; min-height: 44px; padding-top: .58rem; font-weight: 700; color: var(--green-deep); }
+.origin-question:not([open]) { padding-bottom: 0; }
+.origin-question .origin-prompt { margin-top: 0; font-weight: 650; }
 .quiz-actions { position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 9px; padding: 10px 0 max(10px, env(safe-area-inset-bottom)); margin-top: 6px; background: var(--canvas); z-index: 1; }
 .quiz-actions .previous-question { margin-inline-end: auto; }
 .cta { display: inline-flex; min-height: 47px; align-items: center; justify-content: center; text-align: center; text-decoration: none; border: 1px solid transparent; border-radius: 10px; padding: 9px 16px; font-weight: 750; color: #fff; background: var(--green-deep); }
@@ -190,7 +194,8 @@ h1[tabindex]:focus, h2[tabindex]:focus { outline: none; }
   .brand { gap: 7px; font-size: .97rem; }
   .brand small { margin-left: 1px; }
   .brand-mark { width: 32px; height: 32px; }
-  .variant-nav { margin-top: 18px; }
+  .variant-nav { display: grid; grid-template-columns: 1.15fr .85fr 1.1fr; margin-top: 18px; }
+  .variant-nav a { display: grid; place-items: center; padding: 7px 4px; font-size: .875rem; }
   .stage { gap: 9px; padding-inline: 10px; }
   .stage-index { width: 35px; height: 38px; }
   .stage-action { font-size: .8rem; }

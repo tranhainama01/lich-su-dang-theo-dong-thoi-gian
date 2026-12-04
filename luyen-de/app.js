@@ -17,6 +17,12 @@ const variants = {
     notes: "./option-notes-source.json?v=8",
     firstEditionCount: 162,
   },
+  "doi-goc-hoi": {
+    title: "Đổi góc hỏi",
+    description: "Ôn cùng dữ kiện trong Đề gốc nhưng đổi thứ cần tìm, như từ hỏi tác giả sang hỏi tác phẩm hoặc năm. Sau khi trả lời, bạn có thể mở câu gốc để đối chiếu.",
+    file: "./questions-reframed.json?v=1",
+    stageSize: 55,
+  },
 };
 const main = document.getElementById("main");
 const brand = document.getElementById("brand");
@@ -153,21 +159,24 @@ function go(hash) {
 
 function getBank(variant) {
   if (!banks.has(variant)) {
+    const bank = variants[variant];
     const inline = document.getElementById("bank-" + variant);
     const response = inline
       ? Promise.resolve(JSON.parse(inline.textContent))
-      : fetch(variants[variant].file).then((res) => {
+      : fetch(bank.file).then((res) => {
           if (!res.ok) throw new Error("Question bank unavailable");
           return res.json();
         });
-    const notes = fetch(variants[variant].notes)
-      .then((res) => res.ok ? res.json() : null)
-      .catch(() => null);
+    const notes = bank.notes
+      ? fetch(bank.notes).then((res) => res.ok ? res.json() : null).catch(() => null)
+      : Promise.resolve(null);
     const request = Promise.all([response, notes])
       .then(([questions, optionNotes]) => {
-        for (const question of questions) question.optionNotes = optionNotes?.[question.id];
-        const firstEditionCount = variants[variant].firstEditionCount;
-        if (!firstEditionCount) return groupIntoStages(questions);
+        if (optionNotes) {
+          for (const question of questions) question.optionNotes = optionNotes[question.id];
+        }
+        const firstEditionCount = bank.firstEditionCount;
+        if (!firstEditionCount) return groupIntoStages(questions, bank.stageSize);
         // Keep the first edition's stages stable for saved answers and links.
         return [
           ...groupIntoStages(questions.slice(0, firstEditionCount)),
@@ -273,7 +282,7 @@ function dashboard(variant, stages) {
   star.setAttribute("aria-hidden", "true");
   markedLink.append(star, el("span", "", "Câu đã đánh dấu"), el("span", "star-count", String(starredIds.size)));
   view.append(markedLink);
-  {
+  if (variant !== "doi-goc-hoi") {
     const unscored = reviewQuestions(stages).length;
     hero.append(el("p", "grading-count", (totalQuestions - unscored) + " câu có đáp án đối chiếu · " + unscored + " câu cần lưu ý"));
     if (unscored) {
@@ -366,6 +375,25 @@ function optionBreakdown(question, selected = null) {
   });
   section.append(list);
   return section;
+}
+
+function originalQuestion(origin) {
+  const details = el("details", "origin-question");
+  const expected = el("p");
+  expected.append(el("strong", "", "Đáp án đối chiếu của câu gốc "), origin.checkedAnswer);
+  details.append(
+    el("summary", "", "Xem câu hỏi gốc"),
+    el("p", "origin-prompt", origin.prompt),
+    expected,
+  );
+  if (origin.materialAnswer) {
+    const original = el("p");
+    original.append(el("strong", "", "Đáp án ghi trong tài liệu gốc "), origin.materialAnswer);
+    details.append(original);
+  }
+  if (origin.explanation) details.append(el("p", "", origin.explanation));
+  if (origin.note) details.append(el("p", "", origin.note));
+  return details;
 }
 
 function reviewQuestions(stages) {
@@ -480,6 +508,7 @@ function paintAnswer(question, selected, controls, feedback) {
     if (question.sourceNote) original.append(el("p", "", question.sourceNote));
     feedback.append(original);
   }
+  if (question.origin) feedback.append(originalQuestion(question.origin));
   const explanations = optionBreakdown(question, selected);
   if (explanations) feedback.append(explanations);
   feedback.hidden = false;
@@ -738,7 +767,7 @@ function starredMenu(variant, questions) {
 
   function updateCount() {
     const remaining = selected.filter(({ id }) => starredIds.has(id)).length;
-    count.textContent = remaining + " câu từ hai bộ đề";
+    count.textContent = remaining + " câu đã lưu";
     empty.hidden = remaining > 0;
     start.hidden = remaining === 0;
     actions.hidden = remaining === 0 && !canResume;
