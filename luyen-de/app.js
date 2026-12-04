@@ -20,7 +20,8 @@ const variants = {
   "doi-goc-hoi": {
     title: "Đổi góc hỏi",
     description: "Ôn cùng dữ kiện trong Đề gốc nhưng đổi thứ cần tìm, như từ hỏi tác giả sang hỏi tác phẩm hoặc năm. Sau khi trả lời, bạn có thể mở câu gốc để đối chiếu.",
-    file: "./questions-reframed.json?v=1",
+    file: "./questions-reframed.json?v=2",
+    firstEditionCount: 160,
     stageSize: 55,
   },
 };
@@ -179,8 +180,8 @@ function getBank(variant) {
         if (!firstEditionCount) return groupIntoStages(questions, bank.stageSize);
         // Keep the first edition's stages stable for saved answers and links.
         return [
-          ...groupIntoStages(questions.slice(0, firstEditionCount)),
-          ...groupIntoStages(questions.slice(firstEditionCount)),
+          ...groupIntoStages(questions.slice(0, firstEditionCount), bank.stageSize),
+          ...groupIntoStages(questions.slice(firstEditionCount), bank.stageSize),
         ];
       })
       .catch((error) => {
