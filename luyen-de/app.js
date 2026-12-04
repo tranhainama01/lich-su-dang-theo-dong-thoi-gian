@@ -34,6 +34,17 @@ const variants = {
       ["Kết quả Đại hội và Hội nghị Trung ương lần thứ nhất khóa XIV", "https://daihoidangtoanquoc.vn/dai-hoi-lan-thu-xiv-cua-dang-da-thanh-cong-rat-tot-dep-post2744.html"],
     ],
   },
+  "phan-biet-dai-hoi": {
+    title: "Phân biệt Đại hội I–XIV",
+    description: "Ôn cả 14 kỳ Đại hội qua mốc thời gian, nhân vật, quyết định nổi bật và các câu so sánh những kỳ dễ nhầm.",
+    file: "./questions-congress-comparison.json?v=1",
+    stageSize: 56,
+    references: [
+      ["Các kỳ Đại hội I–XII", "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"],
+      ["Nghị quyết Đại hội XIII", "https://baochinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-102288263.htm"],
+      ["Nghị quyết Đại hội XIV", "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"],
+    ],
+  },
 };
 const main = document.getElementById("main");
 const brand = document.getElementById("brand");

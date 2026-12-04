@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "DH-I-time",
+    "prompt": "Đại hội I diễn ra vào thời điểm nào?",
+    "options": [
+      "11–19/2/1951",
+      "27–31/3/1935",
+      "14–20/12/1976",
+      "5–10/9/1960"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội I",
+      "detail": "GT19, PDF 37–39",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-i/nien-bieu-toan-khoa-27"
+    },
+    "evidence": "GT19, PDF 37–39",
+    "explanation": "Đại hội I họp 27–31/3/1935 tại Ma Cao. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp.",
+    "optionNotes": [
+      [
+        "Đại hội II họp 11–19/2/1951 tại Chiêm Hóa, Tuyên Quang. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai."
+      ],
+      [
+        "Đại hội I họp 27–31/3/1935 tại Ma Cao. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp."
+      ],
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ],
+      [
+        "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IX-time",
+    "prompt": "Đại hội IX diễn ra vào thời điểm nào?",
+    "options": [
+      "19–22/4/2001",
+      "12–19/1/2011",
+      "28/6–1/7/1996",
+      "18–25/4/2006"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội IX",
+      "detail": "GT19, PDF 147–153",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ix/dai-hoi-dai-bieu-toan-quoc-lan-thu-ix-cua-dang-11"
+    },
+    "evidence": "GT19, PDF 147–153",
+    "explanation": "Đại hội IX họp 19–22/4/2001 tại Hà Nội. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ.",
+    "optionNotes": [
+      [
+        "Đại hội IX họp 19–22/4/2001 tại Hà Nội. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ."
+      ],
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội VIII họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội. Đại hội VIII tổng kết 10 năm Đổi mới."
+      ],
+      [
+        "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức."
+      ]
+    ]
+  },
+  {
+    "id": "DH-III-highlight",
+    "prompt": "Đại hội III giải quyết sự khác nhau về hoàn cảnh của hai miền bằng chủ trương nào?",
+    "options": [
+      "Đề ra hai chiến lược cách mạng phù hợp với hai miền",
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất",
+      "Ra hoạt động công khai với tên Đảng Lao động Việt Nam",
+      "Xác định nông nghiệp là mặt trận hàng đầu của chặng đường đầu tiên"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội III",
+      "detail": "GT19, PDF 93–97",
+      "url": "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/2aef4b85e835d9c2b85efe8fe9933040cac-dai-hoi-va-hoi-nghi-tw-cua-dcsvn-1930-2018.pdf#page=97"
+    },
+    "evidence": "GT19, PDF 93–97",
+    "explanation": "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước.",
+    "optionNotes": [
+      [
+        "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước."
+      ],
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ],
+      [
+        "Đại hội II. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai. Đại hội thông qua Chính cương của Đảng Lao động Việt Nam."
+      ],
+      [
+        "Đại hội V. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu. Công nghiệp nặng phát triển ở mức vừa sức, phục vụ nông nghiệp và công nghiệp nhẹ."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XII-compare",
+    "prompt": "Cách ghép nào phân biệt đúng chủ trương về kinh tế tư nhân ở Đại hội X và Đại hội XII?",
+    "options": [
+      "X và XII đều chỉ đề cập kinh tế tư nhân trong sản xuất hàng tiêu dùng",
+      "X nêu khu vực tư nhân giữ vai trò chủ đạo · XII xác định kinh tế nhà nước chỉ có vai trò bổ trợ",
+      "X nêu đảng viên được làm kinh tế tư nhân · XII xác định kinh tế tư nhân là một động lực quan trọng",
+      "X nêu kinh tế tư nhân là một động lực quan trọng nhất · XII đề ra lần đầu chủ trương đảng viên làm kinh tế tư nhân"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 154–167 và 185–196",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 154–167 và 185–196",
+    "explanation": "Một mốc nói về quyền và trách nhiệm của đảng viên khi làm kinh tế. Mốc kia đánh giá vai trò của cả khu vực tư nhân.",
+    "optionNotes": [
+      [
+        "Hai Đại hội bàn vấn đề rộng hơn một ngành sản xuất, gồm chủ trương về đảng viên và vị trí của một khu vực kinh tế."
+      ],
+      [
+        "Cách gọi vai trò chủ đạo dành cho kinh tế nhà nước trong các văn kiện về mô hình kinh tế."
+      ],
+      [
+        "Một mốc nói về quyền và trách nhiệm của đảng viên khi làm kinh tế. Mốc kia đánh giá vai trò của cả khu vực tư nhân."
+      ],
+      [
+        "Chủ trương về đảng viên gắn với Đại hội X. Cách diễn đạt một động lực quan trọng nhất được nhấn mạnh tại Đại hội XIV."
+      ]
+    ]
+  },
+  {
+    "id": "DH-V-time",
+    "prompt": "Đại hội V diễn ra vào thời điểm nào theo lịch các phiên họp công khai?",
+    "options": [
+      "14–20/12/1976",
+      "15–18/12/1986",
+      "27–31/3/1982",
+      "5–10/9/1960"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội V",
+      "detail": "GT19, PDF 124–126",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-v/dai-hoi-dai-bieu-toan-quoc-lan-thu-v-cua-dang-21"
+    },
+    "evidence": "GT19, PDF 124–126",
+    "explanation": "Đại hội V họp 27–31/3/1982 tại Hà Nội. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu.",
+    "optionNotes": [
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ],
+      [
+        "Đại hội VI họp 15–18/12/1986 tại Hà Nội. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ],
+      [
+        "Đại hội V họp 27–31/3/1982 tại Hà Nội. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu."
+      ],
+      [
+        "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIII-time",
+    "prompt": "Đại hội XIII diễn ra vào thời điểm nào?",
+    "options": [
+      "20–28/1/2016",
+      "19–23/1/2026",
+      "25/1–1/2/2021",
+      "12–19/1/2011"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIII",
+      "detail": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+      "url": "https://baochinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-102288263.htm"
+    },
+    "evidence": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+    "explanation": "Đại hội XIII họp 25/1–1/2/2021 tại Hà Nội. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045.",
+    "optionNotes": [
+      [
+        "Đại hội XII họp 20–28/1/2016 tại Hà Nội. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ."
+      ],
+      [
+        "Đại hội XIV họp 19–23/1/2026 tại Trung tâm Hội nghị Quốc gia, Hà Nội. Đại hội XIV nhìn lại 40 năm kể từ 1986, xác định chỉ tiêu 5 năm 2026–2030 và tiếp tục hướng tới tầm nhìn 2045."
+      ],
+      [
+        "Đại hội XIII họp 25/1–1/2/2021 tại Hà Nội. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045."
+      ],
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VII-highlight",
+    "prompt": "Cặp văn kiện chiến lược nào gắn với Đại hội VII?",
+    "options": [
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Khởi xướng Đổi mới, đưa ra ba chương trình kinh tế lớn",
+      "Thông qua Cương lĩnh 1991 và Chiến lược đến năm 2000",
+      "Chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VII",
+      "detail": "GT19, PDF 134–139",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vii/dai-hoi-dai-bieu-toan-quoc-lan-thu-vii-cua-dang-17"
+    },
+    "evidence": "GT19, PDF 134–139",
+    "explanation": "Đại hội VII. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991. Chiến lược đi cùng có mốc đích là năm 2000.",
+    "optionNotes": [
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội VI. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ],
+      [
+        "Đại hội VII. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991. Chiến lược đi cùng có mốc đích là năm 2000."
+      ],
+      [
+        "Đại hội VIII. Đại hội VIII tổng kết 10 năm Đổi mới. Đại hội đánh giá đất nước đã cơ bản hoàn thành phần chuẩn bị tiền đề cho công nghiệp hóa."
+      ]
+    ]
+  },
+  {
+    "id": "DH-II-person",
+    "prompt": "Sau Đại hội II, ai giữ chức Tổng Bí thư của Đảng Lao động Việt Nam?",
+    "options": [
+      "Lê Hồng Phong",
+      "Trường Chinh",
+      "Hồ Chí Minh",
+      "Lê Duẩn"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội II",
+      "detail": "GT19, PDF 77–81",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ii/dai-hoi-dai-bieu-toan-quoc-lan-thu-ii-26"
+    },
+    "evidence": "GT19, PDF 77–81",
+    "explanation": "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI.",
+    "optionNotes": [
+      [
+        "Tham gia tổ chức Ban Chỉ huy ở ngoài và chuẩn bị Đại hội I. Niên biểu ghi ông giữ chức Tổng Bí thư từ tháng 3/1935."
+      ],
+      [
+        "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI."
+      ],
+      [
+        "Được bầu làm Chủ tịch Đảng ở Đại hội II và tiếp tục giữ chức Chủ tịch Đảng ở khóa III."
+      ],
+      [
+        "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V."
+      ]
+    ]
+  },
+  {
+    "id": "DH-X-person",
+    "prompt": "Ai tiếp tục làm Tổng Bí thư khóa X sau khi đã giữ chức này ở đầu khóa IX?",
+    "options": [
+      "Lê Khả Phiêu",
+      "Đỗ Mười",
+      "Nông Đức Mạnh",
+      "Nguyễn Phú Trọng"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội X",
+      "detail": "GT19, PDF 154–167",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/gioi-thieu-van-kien-dang/tim-hieu-noi-dung-cac-van-kien-dai-hoi-x-cua-dang-dai-hoi-x-cai-nhin-tong-quan-835"
+    },
+    "evidence": "GT19, PDF 154–167",
+    "explanation": "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006.",
+    "optionNotes": [
+      [
+        "Giữ chức Tổng Bí thư trong giai đoạn cuối khóa VIII, từ 1997 đến Đại hội IX năm 2001."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IV-compare",
+    "prompt": "Đâu là cách phân biệt đúng phạm vi công nghiệp hóa theo đường lối của Đại hội III và IV?",
+    "options": [
+      "III và IV đều chỉ đặt đường lối ở miền Bắc",
+      "III chỉ đặt đường lối ở miền Nam · IV chỉ đặt ở miền Bắc",
+      "III đặt đường lối ở miền Bắc · IV đặt đường lối chung cho cả nước",
+      "III đặt đường lối chung cho cả nước · IV chỉ đặt ở miền Bắc"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 93–97 và 119–121",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 93–97 và 119–121",
+    "explanation": "Ở Đại hội III, công nghiệp hóa xã hội chủ nghĩa gắn với thời kỳ quá độ của miền Bắc. Đại hội IV xác định đường lối xây dựng cho cả nước.",
+    "optionNotes": [
+      [
+        "Phạm vi miền Bắc phù hợp với Đại hội III. Đại hội IV họp sau khi thống nhất, mở rộng phạm vi ra cả nước."
+      ],
+      [
+        "Đại hội III xác định nhiệm vụ công nghiệp hóa ở miền Bắc. Đại hội IV thực hiện đường lối chung sau thống nhất."
+      ],
+      [
+        "Ở Đại hội III, công nghiệp hóa xã hội chủ nghĩa gắn với thời kỳ quá độ của miền Bắc. Đại hội IV xác định đường lối xây dựng cho cả nước."
+      ],
+      [
+        "Năm 1960 hai miền còn chia cắt. Đến 1976, đất nước đã thống nhất về mặt nhà nước."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIV-person",
+    "prompt": "Ai tiếp tục giữ chức Tổng Bí thư sau cuộc bầu tại Hội nghị Trung ương lần thứ nhất khóa XIV?",
+    "options": [
+      "Trần Sỹ Thanh",
+      "Trần Cẩm Tú",
+      "Nguyễn Phú Trọng",
+      "Tô Lâm"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Kết quả Hội nghị Trung ương lần thứ nhất khóa XIV",
+      "detail": "Bầu Tổng Bí thư khóa XIV",
+      "url": "https://xaydungchinhsach.chinhphu.vn/ban-chap-hanh-trung-uong-dang-khoa-xiv-tien-hanh-hoi-nghi-lan-thu-nhat-119260123140718255.htm"
+    },
+    "evidence": "Bầu Tổng Bí thư khóa XIV",
+    "explanation": "Giữ chức Tổng Bí thư vào cuối khóa XIII và được bầu tiếp tục giữ chức tại hội nghị đầu khóa XIV vào ngày 23/1/2026.",
+    "optionNotes": [
+      [
+        "Được Trung ương khóa XIV bầu làm Chủ nhiệm Ủy ban Kiểm tra Trung ương tại hội nghị đầu khóa."
+      ],
+      [
+        "Tiếp tục giữ chức Thường trực Ban Bí thư khi bắt đầu khóa XIV."
+      ],
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ],
+      [
+        "Giữ chức Tổng Bí thư vào cuối khóa XIII và được bầu tiếp tục giữ chức tại hội nghị đầu khóa XIV vào ngày 23/1/2026."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VI-person",
+    "prompt": "Ai giữ chức Tổng Bí thư khi khóa VI bắt đầu, sau kỳ Đại hội khởi xướng Đổi mới?",
+    "options": [
+      "Lê Duẩn",
+      "Nguyễn Văn Linh",
+      "Trường Chinh",
+      "Đỗ Mười"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VI",
+      "detail": "GT19, PDF 128–133",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+    },
+    "evidence": "GT19, PDF 128–133",
+    "explanation": "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986.",
+    "optionNotes": [
+      [
+        "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986."
+      ],
+      [
+        "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XI-highlight",
+    "prompt": "Cặp văn kiện nào được thông qua tại Đại hội XI?",
+    "options": [
+      "Tổng kết 30 năm Đổi mới và nhấn mạnh đổi mới toàn diện, đồng bộ",
+      "Thông qua Cương lĩnh 1991 và Chiến lược đến năm 2000",
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Tổng kết 20 năm Đổi mới, gắn công nghiệp hóa với kinh tế tri thức"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XI",
+      "detail": "GT19, PDF 168–179",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xi/nien-bieu-toan-khoa-4"
+    },
+    "evidence": "GT19, PDF 168–179",
+    "explanation": "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng.",
+    "optionNotes": [
+      [
+        "Đại hội XII. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ. Kinh tế tư nhân được xác định là một động lực quan trọng."
+      ],
+      [
+        "Đại hội VII. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991. Chiến lược đi cùng có mốc đích là năm 2000."
+      ],
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VIII-compare",
+    "prompt": "Thứ tự các kỳ Đại hội tổng kết 10, 20 và 30 năm Đổi mới là gì?",
+    "options": [
+      "VIII → XI → XIII",
+      "IX → X → XIII",
+      "VIII → X → XII",
+      "VII → IX → XI"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 128, 141–143, 154–156 và 185–188",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 128, 141–143, 154–156 và 185–188",
+    "explanation": "Các mốc 1996, 2006 và 2016 lần lượt cách năm khởi đầu Đổi mới 1986 đúng 10, 20 và 30 năm.",
+    "optionNotes": [
+      [
+        "Đại hội XI họp năm 2011 và XIII họp năm 2021, tương ứng 25 và 35 năm sau mốc khởi đầu."
+      ],
+      [
+        "Đại hội IX gắn với mốc 15 năm, X với 20 năm và XIII với 35 năm."
+      ],
+      [
+        "Các mốc 1996, 2006 và 2016 lần lượt cách năm khởi đầu Đổi mới 1986 đúng 10, 20 và 30 năm."
+      ],
+      [
+        "Các kỳ này họp năm 1991, 2001 và 2011, tương ứng 5, 15 và 25 năm sau 1986."
+      ]
+    ]
+  },
+  {
+    "id": "DH-V-person",
+    "prompt": "Ai được bầu lại làm Tổng Bí thư khóa V sau khi đã giữ chức này ở khóa IV?",
+    "options": [
+      "Đỗ Mười",
+      "Lê Duẩn",
+      "Nguyễn Văn Linh",
+      "Trường Chinh"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Tiểu sử Lê Duẩn",
+      "detail": "Nhân sự khóa IV và khóa V",
+      "url": "https://tulieuvankien.dangcongsan.vn/lanh-dao-dang-nha-nuoc/tong-bi-thu/dong-chi-le-duan-74"
+    },
+    "evidence": "Nhân sự khóa IV và khóa V",
+    "explanation": "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V.",
+    "optionNotes": [
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ],
+      [
+        "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986."
+      ],
+      [
+        "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI."
+      ]
+    ]
+  },
+  {
+    "id": "DH-II-highlight",
+    "prompt": "Quyết định tổ chức nào được đưa ra tại Đại hội II trong kháng chiến chống Pháp?",
+    "options": [
+      "Ra hoạt động công khai với tên Đảng Lao động Việt Nam",
+      "Đề ra hai chiến lược cách mạng phù hợp với hai miền",
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất",
+      "Khôi phục hệ thống tổ chức Đảng và tập hợp lại quần chúng"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội II",
+      "detail": "GT19, PDF 77–81",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ii/dai-hoi-dai-bieu-toan-quoc-lan-thu-ii-26"
+    },
+    "evidence": "GT19, PDF 77–81",
+    "explanation": "Đại hội II. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai. Đại hội thông qua Chính cương của Đảng Lao động Việt Nam.",
+    "optionNotes": [
+      [
+        "Đại hội II. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai. Đại hội thông qua Chính cương của Đảng Lao động Việt Nam."
+      ],
+      [
+        "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước."
+      ],
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ],
+      [
+        "Đại hội I. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp. Củng cố tổ chức, vận động quần chúng và tuyên truyền là những nhiệm vụ trước mắt."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VIII-time",
+    "prompt": "Kỳ Đại hội nào họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội tính theo lịch các phiên họp công khai?",
+    "options": [
+      "Đại hội IX",
+      "Đại hội X",
+      "Đại hội VII",
+      "Đại hội VIII"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VIII",
+      "detail": "GT19, PDF 141–146",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-viii/dai-hoi-dai-bieu-toan-quoc-lan-thu-viii-cua-dang-13"
+    },
+    "evidence": "GT19, PDF 141–146",
+    "explanation": "Đại hội VIII họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội. Đại hội VIII tổng kết 10 năm Đổi mới.",
+    "optionNotes": [
+      [
+        "Đại hội IX họp 19–22/4/2001 tại Hà Nội. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ."
+      ],
+      [
+        "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức."
+      ],
+      [
+        "Đại hội VII họp 24–27/6/1991 tại Hội trường Ba Đình, Hà Nội. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội VIII họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội. Đại hội VIII tổng kết 10 năm Đổi mới."
+      ]
+    ]
+  },
+  {
+    "id": "DH-III-compare",
+    "prompt": "Đại hội III xác định vai trò của cách mạng miền Bắc và miền Nam theo cặp nào?",
+    "options": [
+      "Miền Bắc quyết định nhất đối với toàn bộ cách mạng · Miền Nam quyết định trực tiếp đối với giải phóng miền Nam",
+      "Hai miền đều là lực lượng quyết định trực tiếp đối với toàn bộ cách mạng",
+      "Hai miền đều làm cùng một nhiệm vụ xây dựng chủ nghĩa xã hội",
+      "Miền Bắc quyết định trực tiếp đối với giải phóng miền Nam · Miền Nam quyết định nhất đối với toàn bộ cách mạng"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội III",
+      "detail": "GT19, PDF 93–97",
+      "url": "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/2aef4b85e835d9c2b85efe8fe9933040cac-dai-hoi-va-hoi-nghi-tw-cua-dcsvn-1930-2018.pdf#page=97"
+    },
+    "evidence": "GT19, PDF 93–97",
+    "explanation": "Miền Bắc phát triển như căn cứ và hậu phương. Miền Nam trực tiếp thực hiện nhiệm vụ giải phóng trên địa bàn của mình.",
+    "optionNotes": [
+      [
+        "Miền Bắc phát triển như căn cứ và hậu phương. Miền Nam trực tiếp thực hiện nhiệm vụ giải phóng trên địa bàn của mình."
+      ],
+      [
+        "Văn kiện dùng hai cấp độ vai trò và hai phạm vi khác nhau cho từng miền."
+      ],
+      [
+        "Tại Đại hội III, miền Bắc xây dựng chủ nghĩa xã hội và miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ],
+      [
+        "Cặp này đảo vai trò hai miền. Cách diễn đạt dành cho miền Bắc là phạm vi toàn bộ cách mạng."
+      ]
+    ]
+  },
+  {
+    "id": "DH-X-highlight",
+    "prompt": "Nhận định nào ghép đúng dấu mốc tổng kết Đổi mới và hướng công nghiệp hóa của Đại hội X?",
+    "options": [
+      "Xác định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát",
+      "Tổng kết 20 năm Đổi mới, gắn công nghiệp hóa với kinh tế tri thức",
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội X",
+      "detail": "GT19, PDF 154–167",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/gioi-thieu-van-kien-dang/tim-hieu-noi-dung-cac-van-kien-dai-hoi-x-cua-dang-dai-hoi-x-cai-nhin-tong-quan-835"
+    },
+    "evidence": "GT19, PDF 154–167",
+    "explanation": "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế.",
+    "optionNotes": [
+      [
+        "Đại hội IX. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ. Đại hội này cũng thông qua Chiến lược phát triển 2001–2010."
+      ],
+      [
+        "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế."
+      ],
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội VIII. Đại hội VIII tổng kết 10 năm Đổi mới. Đại hội đánh giá đất nước đã cơ bản hoàn thành phần chuẩn bị tiền đề cho công nghiệp hóa."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VII-compare",
+    "prompt": "So sánh số đặc trưng và số phương hướng trong Cương lĩnh 1991 và bản bổ sung năm 2011, cặp nào đúng?",
+    "options": [
+      "1991 có 8 đặc trưng và 8 phương hướng · 2011 có 6 đặc trưng và 7 phương hướng",
+      "1991 có 6 đặc trưng và 8 phương hướng · 2011 có 8 đặc trưng và 7 phương hướng",
+      "1991 và 2011 đều có 8 đặc trưng và 8 phương hướng",
+      "1991 có 6 đặc trưng và 7 phương hướng · 2011 có 8 đặc trưng và 8 phương hướng"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 134–137 và 168–174",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 134–137 và 168–174",
+    "explanation": "Đại hội VII thông qua bản 1991. Hai mươi năm sau, Đại hội XI thông qua bản bổ sung với số lượng cao hơn ở cả hai nhóm.",
+    "optionNotes": [
+      [
+        "Số lượng 8 và 8 thuộc bản bổ sung năm 2011 ở Đại hội XI."
+      ],
+      [
+        "Số phương hướng là 7 ở bản 1991 và 8 ở bản 2011."
+      ],
+      [
+        "Cặp số này dùng cho bản bổ sung. Khi nhớ bản 1991, dùng cặp 6 và 7."
+      ],
+      [
+        "Đại hội VII thông qua bản 1991. Hai mươi năm sau, Đại hội XI thông qua bản bổ sung với số lượng cao hơn ở cả hai nhóm."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIV-highlight",
+    "prompt": "Đâu là nội dung gắn với Đại hội XIV khi nhìn lại Đổi mới và xác định mục tiêu 5 năm tiếp theo?",
+    "options": [
+      "Nhìn lại 35 năm Đổi mới, xác định Chiến lược 2021–2030 và tầm nhìn 2045",
+      "Tổng kết 30 năm Đổi mới và nhấn mạnh đổi mới toàn diện, đồng bộ",
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Tổng kết 40 năm Đổi mới và đề ra mục tiêu cho giai đoạn 2026–2030"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIV",
+      "detail": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+    "explanation": "Đại hội XIV. Đại hội XIV nhìn lại 40 năm kể từ 1986, xác định chỉ tiêu 5 năm 2026–2030 và tiếp tục hướng tới tầm nhìn 2045.",
+    "optionNotes": [
+      [
+        "Đại hội XIII. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045. Ba mốc tương ứng với ba bước phát triển."
+      ],
+      [
+        "Đại hội XII. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ. Kinh tế tư nhân được xác định là một động lực quan trọng."
+      ],
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội XIV. Đại hội XIV nhìn lại 40 năm kể từ 1986, xác định chỉ tiêu 5 năm 2026–2030 và tiếp tục hướng tới tầm nhìn 2045."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XI-compare",
+    "prompt": "Ba đột phá chiến lược về thể chế, nguồn nhân lực và kết cấu hạ tầng tại Đại hội XI được nêu trong văn kiện nào?",
+    "options": [
+      "Cương lĩnh xây dựng đất nước năm 1991",
+      "Chiến lược phát triển kinh tế – xã hội 2001–2010",
+      "Chiến lược phát triển kinh tế – xã hội 2011–2020",
+      "Chiến lược phát triển kinh tế – xã hội 2021–2030"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện Đại hội XI",
+      "detail": "Chiến lược phát triển kinh tế – xã hội 2011–2020",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xi/nien-bieu-toan-khoa-4"
+    },
+    "evidence": "Chiến lược phát triển kinh tế – xã hội 2011–2020",
+    "explanation": "Đại hội XI thông qua hai văn kiện dễ nhầm. Bản Cương lĩnh nói về định hướng lâu dài, còn Chiến lược 10 năm nêu ba đột phá.",
+    "optionNotes": [
+      [
+        "Cương lĩnh 1991 thuộc Đại hội VII và nêu phương hướng lâu dài của thời kỳ quá độ."
+      ],
+      [
+        "Chiến lược này được thông qua tại Đại hội IX, trước kỳ Đại hội XI mười năm."
+      ],
+      [
+        "Đại hội XI thông qua hai văn kiện dễ nhầm. Bản Cương lĩnh nói về định hướng lâu dài, còn Chiến lược 10 năm nêu ba đột phá."
+      ],
+      [
+        "Chiến lược đến 2030 gắn với Đại hội XIII, kỳ họp năm 2021."
+      ]
+    ]
+  },
+  {
+    "id": "DH-I-person",
+    "prompt": "Ai gắn với chức Tổng Bí thư từ tháng 3/1935 và quá trình phục hồi tổ chức Đảng trước Đại hội I?",
+    "options": [
+      "Hà Huy Tập",
+      "Nguyễn Văn Cừ",
+      "Lê Hồng Phong",
+      "Trần Phú"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Niên biểu Ban Bí thư khóa I",
+      "detail": "Niên biểu và phân công lãnh đạo",
+      "url": "https://tulieuvankien.dangcongsan.vn/bo-chinh-tri-ban-bi-thu-ban-chap-hanh-trung-uong/ban-bi-thu/khoa-i"
+    },
+    "evidence": "Niên biểu và phân công lãnh đạo",
+    "explanation": "Tham gia tổ chức Ban Chỉ huy ở ngoài và chuẩn bị Đại hội I. Niên biểu ghi ông giữ chức Tổng Bí thư từ tháng 3/1935.",
+    "optionNotes": [
+      [
+        "Chủ trì Đại hội I tại Ma Cao. Mốc giữ chức Tổng Bí thư của ông thuộc năm 1936."
+      ],
+      [
+        "Được bầu làm Tổng Bí thư tại Hội nghị Trung ương tháng 3/1938 và viết Tự chỉ trích năm 1939."
+      ],
+      [
+        "Tham gia tổ chức Ban Chỉ huy ở ngoài và chuẩn bị Đại hội I. Niên biểu ghi ông giữ chức Tổng Bí thư từ tháng 3/1935."
+      ],
+      [
+        "Là Tổng Bí thư đầu tiên của Đảng, được bầu tại Hội nghị Trung ương tháng 10/1930, trước kỳ Đại hội I."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VI-highlight",
+    "prompt": "Đại hội VI mở ra bước chuyển nào trong đường lối phát triển đất nước?",
+    "options": [
+      "Khởi xướng Đổi mới, đưa ra ba chương trình kinh tế lớn",
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất",
+      "Xác định nông nghiệp là mặt trận hàng đầu của chặng đường đầu tiên",
+      "Thông qua Cương lĩnh 1991 và Chiến lược đến năm 2000"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VI",
+      "detail": "GT19, PDF 128–133",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+    },
+    "evidence": "GT19, PDF 128–133",
+    "explanation": "Đại hội VI. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế.",
+    "optionNotes": [
+      [
+        "Đại hội VI. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ],
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ],
+      [
+        "Đại hội V. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu. Công nghiệp nặng phát triển ở mức vừa sức, phục vụ nông nghiệp và công nghiệp nhẹ."
+      ],
+      [
+        "Đại hội VII. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991. Chiến lược đi cùng có mốc đích là năm 2000."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IV-time",
+    "prompt": "Kỳ Đại hội nào họp 14–20/12/1976 tại Hà Nội?",
+    "options": [
+      "Đại hội III",
+      "Đại hội IV",
+      "Đại hội VI",
+      "Đại hội V"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội IV",
+      "detail": "GT19, PDF 119–123",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-iv/dai-hoi-dai-bieu-toan-quoc-lan-thu-iv-cua-dang-22"
+    },
+    "evidence": "GT19, PDF 119–123",
+    "explanation": "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước.",
+    "optionNotes": [
+      [
+        "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ],
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ],
+      [
+        "Đại hội VI họp 15–18/12/1986 tại Hà Nội. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ],
+      [
+        "Đại hội V họp 27–31/3/1982 tại Hà Nội. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XII-time",
+    "prompt": "Kỳ Đại hội nào họp 20–28/1/2016 tại Hà Nội?",
+    "options": [
+      "Đại hội XII",
+      "Đại hội XI",
+      "Đại hội X",
+      "Đại hội XIII"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XII",
+      "detail": "GT19, PDF 185–196",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xii/nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xii-1596?categoryId=104000018"
+    },
+    "evidence": "GT19, PDF 185–196",
+    "explanation": "Đại hội XII họp 20–28/1/2016 tại Hà Nội. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ.",
+    "optionNotes": [
+      [
+        "Đại hội XII họp 20–28/1/2016 tại Hà Nội. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ."
+      ],
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức."
+      ],
+      [
+        "Đại hội XIII họp 25/1–1/2/2021 tại Hà Nội. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IX-person",
+    "prompt": "Ai giữ chức Tổng Bí thư khi khóa IX bắt đầu vào năm 2001?",
+    "options": [
+      "Nguyễn Phú Trọng",
+      "Đỗ Mười",
+      "Nông Đức Mạnh",
+      "Lê Khả Phiêu"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội IX",
+      "detail": "GT19, PDF 147–153",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ix/dai-hoi-dai-bieu-toan-quoc-lan-thu-ix-cua-dang-11"
+    },
+    "evidence": "GT19, PDF 147–153",
+    "explanation": "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006.",
+    "optionNotes": [
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Giữ chức Tổng Bí thư trong giai đoạn cuối khóa VIII, từ 1997 đến Đại hội IX năm 2001."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIII-person",
+    "prompt": "Ai được bầu tại hội nghị đầu khóa XIII và trình bày diễn văn bế mạc Đại hội XIII ngày 1/2/2021?",
+    "options": [
+      "Tô Lâm",
+      "Trần Cẩm Tú",
+      "Nông Đức Mạnh",
+      "Nguyễn Phú Trọng"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Thông tin bế mạc Đại hội XIII",
+      "detail": "Bầu nhân sự khóa XIII và phiên bế mạc",
+      "url": "https://baochinhphu.vn/be-mac-dai-hoi-dang-toan-quoc-lan-thu-xiii-102286928.htm"
+    },
+    "evidence": "Bầu nhân sự khóa XIII và phiên bế mạc",
+    "explanation": "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII.",
+    "optionNotes": [
+      [
+        "Giữ chức Tổng Bí thư vào cuối khóa XIII và được bầu tiếp tục giữ chức tại hội nghị đầu khóa XIV vào ngày 23/1/2026."
+      ],
+      [
+        "Tiếp tục giữ chức Thường trực Ban Bí thư khi bắt đầu khóa XIV."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VIII-person",
+    "prompt": "Ai được bầu lại làm Tổng Bí thư khi bắt đầu khóa VIII, sau khi đảm nhiệm chức này từ Đại hội VII?",
+    "options": [
+      "Nông Đức Mạnh",
+      "Nguyễn Văn Linh",
+      "Đỗ Mười",
+      "Lê Khả Phiêu"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VIII",
+      "detail": "GT19, PDF 141–146",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-viii/dai-hoi-dai-bieu-toan-quoc-lan-thu-viii-cua-dang-13"
+    },
+    "evidence": "GT19, PDF 141–146",
+    "explanation": "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996.",
+    "optionNotes": [
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ],
+      [
+        "Giữ chức Tổng Bí thư trong giai đoạn cuối khóa VIII, từ 1997 đến Đại hội IX năm 2001."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VI-compare",
+    "prompt": "Cách ghép vai trò của Trường Chinh và Nguyễn Văn Linh tại Đại hội VI nào đúng?",
+    "options": [
+      "Nguyễn Văn Linh trình bày Báo cáo chính trị · Đỗ Mười giữ chức Tổng Bí thư khóa VI",
+      "Trường Chinh giữ chức Tổng Bí thư khóa VI · Nguyễn Văn Linh trình bày Báo cáo chính trị",
+      "Trường Chinh trình bày Báo cáo chính trị · Nguyễn Văn Linh giữ chức Tổng Bí thư khóa VI",
+      "Trường Chinh và Nguyễn Văn Linh cùng giữ chức Tổng Bí thư khóa VI"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Tiểu sử Trường Chinh",
+      "detail": "Trình bày Báo cáo chính trị và nhân sự tại Đại hội VI",
+      "url": "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/6139a8d166c10e293f2e713cf5548f9dTruong-Chinh-Tieusu.pdf#page=461"
+    },
+    "evidence": "Trình bày Báo cáo chính trị và nhân sự tại Đại hội VI",
+    "explanation": "Một người trình bày báo cáo của khóa trước, người còn lại giữ chức Tổng Bí thư của khóa mới.",
+    "optionNotes": [
+      [
+        "Đỗ Mười gắn với đầu khóa VII năm 1991. Báo cáo tại Đại hội VI do Trường Chinh trình bày."
+      ],
+      [
+        "Cặp này đảo vai trò. Trường Chinh trình bày báo cáo của Trung ương khóa V."
+      ],
+      [
+        "Một người trình bày báo cáo của khóa trước, người còn lại giữ chức Tổng Bí thư của khóa mới."
+      ],
+      [
+        "Trường Chinh giữ chức Tổng Bí thư những tháng cuối khóa V năm 1986. Nguyễn Văn Linh giữ chức này khi khóa VI bắt đầu."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIV-compare",
+    "prompt": "Khi so sánh Đại hội XIII và XIV, cách ghép nào đúng về số năm Đổi mới và thời kỳ kế hoạch 5 năm mỗi kỳ đề ra?",
+    "options": [
+      "XIII nhìn lại 35 năm, kế hoạch 2021–2025 · XIV nhìn lại 40 năm, mục tiêu 2026–2030",
+      "XIII và XIV cùng nhìn lại 40 năm, cùng đề ra kế hoạch 2026–2030",
+      "XIII nhìn lại 40 năm, kế hoạch 2021–2025 · XIV nhìn lại 35 năm, mục tiêu 2026–2030",
+      "XIII nhìn lại 30 năm, kế hoạch 2016–2020 · XIV nhìn lại 35 năm, kế hoạch 2021–2025"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIV",
+      "detail": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+    "explanation": "Tính số năm từ 1986. Đại hội XIII họp năm 2021, còn XIV họp năm 2026 và đặt mục tiêu cho năm năm tiếp theo.",
+    "optionNotes": [
+      [
+        "Tính số năm từ 1986. Đại hội XIII họp năm 2021, còn XIV họp năm 2026 và đặt mục tiêu cho năm năm tiếp theo."
+      ],
+      [
+        "Giai đoạn 2026–2030 thuộc Đại hội XIV. Đại hội XIII nhìn lại 35 năm và đề ra kế hoạch 2021–2025."
+      ],
+      [
+        "Thời kỳ kế hoạch đúng nhưng số năm Đổi mới đã đổi chỗ. Từ 1986 đến 2026 là 40 năm."
+      ],
+      [
+        "Cặp này lùi cả hai kỳ một nhiệm kỳ. Mốc 30 năm và kế hoạch 2016–2020 gắn với Đại hội XII."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IX-highlight",
+    "prompt": "Việc xác định mô hình kinh tế tại Đại hội IX có nội dung nổi bật nào?",
+    "options": [
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa",
+      "Tổng kết 20 năm Đổi mới, gắn công nghiệp hóa với kinh tế tri thức",
+      "Xác định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội IX",
+      "detail": "GT19, PDF 147–153",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ix/dai-hoi-dai-bieu-toan-quoc-lan-thu-ix-cua-dang-11"
+    },
+    "evidence": "GT19, PDF 147–153",
+    "explanation": "Đại hội IX. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ. Đại hội này cũng thông qua Chiến lược phát triển 2001–2010.",
+    "optionNotes": [
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội VIII. Đại hội VIII tổng kết 10 năm Đổi mới. Đại hội đánh giá đất nước đã cơ bản hoàn thành phần chuẩn bị tiền đề cho công nghiệp hóa."
+      ],
+      [
+        "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế."
+      ],
+      [
+        "Đại hội IX. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ. Đại hội này cũng thông qua Chiến lược phát triển 2001–2010."
+      ]
+    ]
+  },
+  {
+    "id": "DH-II-compare",
+    "prompt": "Theo thứ tự Đại hội I, II và IV, ba tên Đảng lần lượt gắn với các kỳ này là gì?",
+    "options": [
+      "Đảng Cộng sản Việt Nam → Đảng Cộng sản Đông Dương → Đảng Lao động Việt Nam",
+      "Đảng Cộng sản Đông Dương → Đảng Lao động Việt Nam → Đảng Cộng sản Việt Nam",
+      "Đảng Cộng sản Đông Dương → Đảng Cộng sản Việt Nam → Đảng Lao động Việt Nam",
+      "Đảng Lao động Việt Nam → Đảng Cộng sản Đông Dương → Đảng Cộng sản Việt Nam"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 37–39, 77–81 và 119–121",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 37–39, 77–81 và 119–121",
+    "explanation": "Đại hội I họp dưới tên Đảng Cộng sản Đông Dương. Đại hội II công khai với tên Đảng Lao động Việt Nam. Đại hội IV quyết định dùng tên Đảng Cộng sản Việt Nam.",
+    "optionNotes": [
+      [
+        "Tên Đảng Cộng sản Việt Nam có từ đầu năm 1930, trước Đại hội I. Năm 1976, Đại hội IV quyết định dùng lại tên này."
+      ],
+      [
+        "Đại hội I họp dưới tên Đảng Cộng sản Đông Dương. Đại hội II công khai với tên Đảng Lao động Việt Nam. Đại hội IV quyết định dùng tên Đảng Cộng sản Việt Nam."
+      ],
+      [
+        "Trình tự này đảo hai tên ở Đại hội II và IV. Đại hội II gắn với kháng chiến chống Pháp, Đại hội IV họp sau thống nhất."
+      ],
+      [
+        "Tên Đảng Lao động Việt Nam xuất hiện khi Đảng ra hoạt động công khai tại Đại hội II, sau Đại hội I."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XI-time",
+    "prompt": "Đại hội XI diễn ra vào thời điểm nào?",
+    "options": [
+      "24–27/6/1991",
+      "12–19/1/2011",
+      "18–25/4/2006",
+      "20–28/1/2016"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XI",
+      "detail": "GT19, PDF 168–179",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xi/nien-bieu-toan-khoa-4"
+    },
+    "evidence": "GT19, PDF 168–179",
+    "explanation": "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991.",
+    "optionNotes": [
+      [
+        "Đại hội VII họp 24–27/6/1991 tại Hội trường Ba Đình, Hà Nội. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức."
+      ],
+      [
+        "Đại hội XII họp 20–28/1/2016 tại Hà Nội. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IV-person",
+    "prompt": "Ai giữ chức Tổng Bí thư khóa IV, nhiệm kỳ đầu tiên sau thống nhất đất nước về mặt nhà nước?",
+    "options": [
+      "Lê Duẩn",
+      "Trường Chinh",
+      "Phạm Văn Đồng",
+      "Nguyễn Văn Linh"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Tiểu sử Lê Duẩn",
+      "detail": "Nhân sự khóa IV và khóa V",
+      "url": "https://tulieuvankien.dangcongsan.vn/lanh-dao-dang-nha-nuoc/tong-bi-thu/dong-chi-le-duan-74"
+    },
+    "evidence": "Nhân sự khóa IV và khóa V",
+    "explanation": "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V.",
+    "optionNotes": [
+      [
+        "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V."
+      ],
+      [
+        "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI."
+      ],
+      [
+        "Gắn với cương vị Thủ tướng và vai trò trưởng đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Giơnevơ năm 1954."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIII-highlight",
+    "prompt": "Mốc nhìn lại Đổi mới, chiến lược và tầm nhìn nào đi với Đại hội XIII?",
+    "options": [
+      "Nhìn lại 35 năm Đổi mới, xác định Chiến lược 2021–2030 và tầm nhìn 2045",
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Tổng kết 40 năm Đổi mới và đề ra mục tiêu cho giai đoạn 2026–2030",
+      "Tổng kết 30 năm Đổi mới và nhấn mạnh đổi mới toàn diện, đồng bộ"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIII",
+      "detail": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+      "url": "https://baochinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-102288263.htm"
+    },
+    "evidence": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+    "explanation": "Đại hội XIII. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045. Ba mốc tương ứng với ba bước phát triển.",
+    "optionNotes": [
+      [
+        "Đại hội XIII. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045. Ba mốc tương ứng với ba bước phát triển."
+      ],
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội XIV. Đại hội XIV nhìn lại 40 năm kể từ 1986, xác định chỉ tiêu 5 năm 2026–2030 và tiếp tục hướng tới tầm nhìn 2045."
+      ],
+      [
+        "Đại hội XII. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ. Kinh tế tư nhân được xác định là một động lực quan trọng."
+      ]
+    ]
+  },
+  {
+    "id": "DH-III-time",
+    "prompt": "Đại hội III diễn ra vào thời điểm nào theo lịch các phiên họp công khai?",
+    "options": [
+      "11–19/2/1951",
+      "27–31/3/1982",
+      "14–20/12/1976",
+      "5–10/9/1960"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội III",
+      "detail": "GT19, PDF 93–97",
+      "url": "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/2aef4b85e835d9c2b85efe8fe9933040cac-dai-hoi-va-hoi-nghi-tw-cua-dcsvn-1930-2018.pdf#page=97"
+    },
+    "evidence": "GT19, PDF 93–97",
+    "explanation": "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân.",
+    "optionNotes": [
+      [
+        "Đại hội II họp 11–19/2/1951 tại Chiêm Hóa, Tuyên Quang. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai."
+      ],
+      [
+        "Đại hội V họp 27–31/3/1982 tại Hà Nội. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu."
+      ],
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ],
+      [
+        "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XII-person",
+    "prompt": "Ai được bầu lại làm Tổng Bí thư tại hội nghị đầu khóa XII, sau nhiệm kỳ khóa XI?",
+    "options": [
+      "Trần Cẩm Tú",
+      "Nguyễn Phú Trọng",
+      "Tô Lâm",
+      "Nông Đức Mạnh"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Niên biểu toàn khóa XII",
+      "detail": "Hội nghị lần thứ nhất Ban Chấp hành Trung ương khóa XII",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xii/nien-bieu-toan-khoa-2"
+    },
+    "evidence": "Hội nghị lần thứ nhất Ban Chấp hành Trung ương khóa XII",
+    "explanation": "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII.",
+    "optionNotes": [
+      [
+        "Tiếp tục giữ chức Thường trực Ban Bí thư khi bắt đầu khóa XIV."
+      ],
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ],
+      [
+        "Giữ chức Tổng Bí thư vào cuối khóa XIII và được bầu tiếp tục giữ chức tại hội nghị đầu khóa XIV vào ngày 23/1/2026."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ]
+    ]
+  },
+  {
+    "id": "DH-V-highlight",
+    "prompt": "Điểm nhấn của Đại hội V khi xác định thứ tự ưu tiên trong chặng đầu của thời kỳ quá độ là gì?",
+    "options": [
+      "Đề ra hai chiến lược cách mạng phù hợp với hai miền",
+      "Khởi xướng Đổi mới, đưa ra ba chương trình kinh tế lớn",
+      "Xác định nông nghiệp là mặt trận hàng đầu của chặng đường đầu tiên",
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất"
+    ],
+    "answer": 2,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội V",
+      "detail": "GT19, PDF 124–126",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-v/dai-hoi-dai-bieu-toan-quoc-lan-thu-v-cua-dang-21"
+    },
+    "evidence": "GT19, PDF 124–126",
+    "explanation": "Đại hội V. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu. Công nghiệp nặng phát triển ở mức vừa sức, phục vụ nông nghiệp và công nghiệp nhẹ.",
+    "optionNotes": [
+      [
+        "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước."
+      ],
+      [
+        "Đại hội VI. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ],
+      [
+        "Đại hội V. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu. Công nghiệp nặng phát triển ở mức vừa sức, phục vụ nông nghiệp và công nghiệp nhẹ."
+      ],
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ]
+    ]
+  },
+  {
+    "id": "DH-I-highlight",
+    "prompt": "Đâu là nhiệm vụ nổi bật của Đại hội I trong bối cảnh tổ chức bị đàn áp nặng đầu thập niên 1930?",
+    "options": [
+      "Đề ra hai chiến lược cách mạng phù hợp với hai miền",
+      "Khôi phục hệ thống tổ chức Đảng và tập hợp lại quần chúng",
+      "Ra hoạt động công khai với tên Đảng Lao động Việt Nam",
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội I",
+      "detail": "GT19, PDF 37–39",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-i/nien-bieu-toan-khoa-27"
+    },
+    "evidence": "GT19, PDF 37–39",
+    "explanation": "Đại hội I. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp. Củng cố tổ chức, vận động quần chúng và tuyên truyền là những nhiệm vụ trước mắt.",
+    "optionNotes": [
+      [
+        "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước."
+      ],
+      [
+        "Đại hội I. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp. Củng cố tổ chức, vận động quần chúng và tuyên truyền là những nhiệm vụ trước mắt."
+      ],
+      [
+        "Đại hội II. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai. Đại hội thông qua Chính cương của Đảng Lao động Việt Nam."
+      ],
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VII-time",
+    "prompt": "Đại hội VII diễn ra vào thời điểm nào?",
+    "options": [
+      "24–27/6/1991",
+      "12–19/1/2011",
+      "28/6–1/7/1996",
+      "15–18/12/1986"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VII",
+      "detail": "GT19, PDF 134–139",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vii/dai-hoi-dai-bieu-toan-quoc-lan-thu-vii-cua-dang-17"
+    },
+    "evidence": "GT19, PDF 134–139",
+    "explanation": "Đại hội VII họp 24–27/6/1991 tại Hội trường Ba Đình, Hà Nội. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991.",
+    "optionNotes": [
+      [
+        "Đại hội VII họp 24–27/6/1991 tại Hội trường Ba Đình, Hà Nội. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội VIII họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội. Đại hội VIII tổng kết 10 năm Đổi mới."
+      ],
+      [
+        "Đại hội VI họp 15–18/12/1986 tại Hà Nội. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ]
+    ]
+  },
+  {
+    "id": "DH-X-compare",
+    "prompt": "Đại hội X họp vào tháng 4/2006. Mốc nào đánh dấu Việt Nam chính thức trở thành thành viên WTO, sau khi tổ chức này thông qua kết nạp?",
+    "options": [
+      "25/4/2006",
+      "11/1/2007",
+      "7/11/2006",
+      "1/1/2007"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Thông tin gia nhập WTO của Việt Nam",
+      "detail": "Nghị định thư và ngày tư cách thành viên có hiệu lực",
+      "url": "https://www.wto.org/english/thewto_e/acc_e/a1_vietnam_e.htm"
+    },
+    "evidence": "Nghị định thư và ngày tư cách thành viên có hiệu lực",
+    "explanation": "Hồ sơ WTO ghi đây là ngày tư cách thành viên của Việt Nam bắt đầu có hiệu lực.",
+    "optionNotes": [
+      [
+        "Đây là ngày kết thúc Đại hội X. Hồ sơ gia nhập WTO được quyết định sau đó."
+      ],
+      [
+        "Hồ sơ WTO ghi đây là ngày tư cách thành viên của Việt Nam bắt đầu có hiệu lực."
+      ],
+      [
+        "Đây là ngày WTO thông qua việc kết nạp. Tư cách thành viên phát sinh sau khi hoàn thành thủ tục cần thiết."
+      ],
+      [
+        "Ngày có hiệu lực là ngày 11 của tháng 1, theo hồ sơ gia nhập của WTO."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VII-person",
+    "prompt": "Ai giữ chức Tổng Bí thư khóa VII, gắn với kỳ Đại hội thông qua Cương lĩnh 1991?",
+    "options": [
+      "Nông Đức Mạnh",
+      "Đỗ Mười",
+      "Nguyễn Văn Linh",
+      "Lê Khả Phiêu"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VII",
+      "detail": "GT19, PDF 134–139",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vii/dai-hoi-dai-bieu-toan-quoc-lan-thu-vii-cua-dang-17"
+    },
+    "evidence": "GT19, PDF 134–139",
+    "explanation": "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996.",
+    "optionNotes": [
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa VI, gắn với việc triển khai đường lối Đổi mới từ năm 1986."
+      ],
+      [
+        "Giữ chức Tổng Bí thư trong giai đoạn cuối khóa VIII, từ 1997 đến Đại hội IX năm 2001."
+      ]
+    ]
+  },
+  {
+    "id": "DH-III-person",
+    "prompt": "Khi kiện toàn nhân sự khóa III, ai giữ chức Bí thư thứ nhất Ban Chấp hành Trung ương?",
+    "options": [
+      "Lê Duẩn",
+      "Phạm Văn Đồng",
+      "Trường Chinh",
+      "Hồ Chí Minh"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Tiểu sử Lê Duẩn",
+      "detail": "Đại hội III và chức danh Bí thư thứ nhất",
+      "url": "https://tulieuvankien.dangcongsan.vn/lanh-dao-dang-nha-nuoc/tong-bi-thu/dong-chi-le-duan-74"
+    },
+    "evidence": "Đại hội III và chức danh Bí thư thứ nhất",
+    "explanation": "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V.",
+    "optionNotes": [
+      [
+        "Giữ chức Bí thư thứ nhất ở khóa III, sau đó là Tổng Bí thư ở khóa IV và đầu khóa V."
+      ],
+      [
+        "Gắn với cương vị Thủ tướng và vai trò trưởng đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Giơnevơ năm 1954."
+      ],
+      [
+        "Làm Tổng Bí thư ở khóa II và giữ chức này trong những tháng cuối khóa V năm 1986. Ông trình bày Báo cáo chính trị tại Đại hội VI."
+      ],
+      [
+        "Được bầu làm Chủ tịch Đảng ở Đại hội II và tiếp tục giữ chức Chủ tịch Đảng ở khóa III."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XII-highlight",
+    "prompt": "Đâu là điểm nhấn của Đại hội XII về Đổi mới?",
+    "options": [
+      "Tổng kết 30 năm Đổi mới và nhấn mạnh đổi mới toàn diện, đồng bộ",
+      "Tổng kết 20 năm Đổi mới, gắn công nghiệp hóa với kinh tế tri thức",
+      "Thông qua Cương lĩnh bổ sung năm 2011 và Chiến lược 2011–2020",
+      "Nhìn lại 35 năm Đổi mới, xác định Chiến lược 2021–2030 và tầm nhìn 2045"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XII",
+      "detail": "GT19, PDF 185–196",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xii/nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xii-1596?categoryId=104000018"
+    },
+    "evidence": "GT19, PDF 185–196",
+    "explanation": "Đại hội XII. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ. Kinh tế tư nhân được xác định là một động lực quan trọng.",
+    "optionNotes": [
+      [
+        "Đại hội XII. Đại hội XII đặt nhiệm vụ xây dựng Đảng gắn với công cuộc Đổi mới toàn diện, đồng bộ. Kinh tế tư nhân được xác định là một động lực quan trọng."
+      ],
+      [
+        "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế."
+      ],
+      [
+        "Đại hội XI. Đại hội XI bổ sung Cương lĩnh 1991. Chiến lược 2011–2020 xác định ba đột phá về thể chế, nhân lực và hạ tầng."
+      ],
+      [
+        "Đại hội XIII. Đại hội XIII kết hợp kế hoạch 2021–2025, chiến lược đến 2030 và tầm nhìn đến 2045. Ba mốc tương ứng với ba bước phát triển."
+      ]
+    ]
+  },
+  {
+    "id": "DH-I-compare",
+    "prompt": "Cách ghép thời gian nào phân biệt đúng Hội nghị hợp nhất, Đại hội I của Đảng và Đại hội VII Quốc tế Cộng sản?",
+    "options": [
+      "Hợp nhất tháng 3/1935 · Đại hội I đầu 1930 · Quốc tế Cộng sản tháng 7/1935",
+      "Hợp nhất đầu 1930 · Đại hội I tháng 3/1935 · Quốc tế Cộng sản tháng 7/1936",
+      "Hợp nhất đầu 1930 · Đại hội I tháng 7/1935 · Quốc tế Cộng sản tháng 3/1935",
+      "Hợp nhất đầu 1930 · Đại hội I tháng 3/1935 · Quốc tế Cộng sản tháng 7/1935"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Niên biểu toàn khóa I",
+      "detail": "Hội nghị hợp nhất và Đại hội I",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-i/nien-bieu-toan-khoa-27"
+    },
+    "evidence": "Hội nghị hợp nhất và Đại hội I",
+    "explanation": "Hội nghị hợp nhất thành lập Đảng đầu 1930. Hai kỳ Đại hội năm 1935 thuộc hai tổ chức và diễn ra cách nhau vài tháng.",
+    "optionNotes": [
+      [
+        "Hội nghị hợp nhất có trước Đại hội I khoảng năm năm. Đại hội I diễn ra để củng cố tổ chức đã được thành lập."
+      ],
+      [
+        "Tháng 7/1936 gắn với Hội nghị Trung ương chuyển hướng sang vận động dân chủ. Đại hội Quốc tế Cộng sản diễn ra trước đó một năm."
+      ],
+      [
+        "Tháng 3 là kỳ Đại hội của Đảng ở Ma Cao. Tháng 7 là kỳ Đại hội Quốc tế Cộng sản ở Mát-xcơ-va."
+      ],
+      [
+        "Hội nghị hợp nhất thành lập Đảng đầu 1930. Hai kỳ Đại hội năm 1935 thuộc hai tổ chức và diễn ra cách nhau vài tháng."
+      ]
+    ]
+  },
+  {
+    "id": "DH-X-time",
+    "prompt": "Kỳ Đại hội nào họp 18–25/4/2006 tại Hà Nội?",
+    "options": [
+      "Đại hội XI",
+      "Đại hội VIII",
+      "Đại hội IX",
+      "Đại hội X"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội X",
+      "detail": "GT19, PDF 154–167",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/gioi-thieu-van-kien-dang/tim-hieu-noi-dung-cac-van-kien-dai-hoi-x-cua-dang-dai-hoi-x-cai-nhin-tong-quan-835"
+    },
+    "evidence": "GT19, PDF 154–167",
+    "explanation": "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức.",
+    "optionNotes": [
+      [
+        "Đại hội XI họp 12–19/1/2011 tại Hà Nội. Đại hội XI bổ sung Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội VIII họp 28/6–1/7/1996 tại Hội trường Ba Đình, Hà Nội. Đại hội VIII tổng kết 10 năm Đổi mới."
+      ],
+      [
+        "Đại hội IX họp 19–22/4/2001 tại Hà Nội. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ."
+      ],
+      [
+        "Đại hội X họp 18–25/4/2006 tại Hà Nội. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIV-time",
+    "prompt": "Đại hội XIV thực tế họp từ ngày nào đến ngày nào nếu tính cả phiên trù bị?",
+    "options": [
+      "20–23/1/2026",
+      "19–23/1/2026",
+      "19–25/1/2026",
+      "25/1–1/2/2021"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIV",
+      "detail": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-119260206221643667.htm"
+    },
+    "evidence": "Nghị quyết Đại hội XIV, phần mở đầu và mục I–II",
+    "explanation": "Ngày 19/1 họp trù bị. Sáng 20/1 khai mạc chính thức và chiều 23/1 bế mạc.",
+    "optionNotes": [
+      [
+        "Khoảng này tính từ phiên khai mạc chính thức ngày 20/1."
+      ],
+      [
+        "Ngày 19/1 họp trù bị. Sáng 20/1 khai mạc chính thức và chiều 23/1 bế mạc."
+      ],
+      [
+        "Đây là lịch công bố trước khi Đại hội điều chỉnh chương trình."
+      ],
+      [
+        "Đây là thời gian họp của Đại hội XIII, kỳ trước Đại hội XIV."
+      ]
+    ]
+  },
+  {
+    "id": "DH-V-compare",
+    "prompt": "Cách ghép nào phân biệt đúng trọng tâm kinh tế của ba Đại hội IV, V và VI?",
+    "options": [
+      "IV nêu ba chương trình kinh tế · V ưu tiên công nghiệp nặng · VI coi nông nghiệp là mặt trận hàng đầu",
+      "IV coi nông nghiệp là mặt trận hàng đầu · V nêu ba chương trình kinh tế · VI ưu tiên công nghiệp nặng",
+      "IV và V đều ưu tiên tối đa công nghiệp nặng · VI chỉ đặt mục tiêu về hàng xuất khẩu",
+      "IV ưu tiên hợp lý công nghiệp nặng · V coi nông nghiệp là mặt trận hàng đầu · VI nêu ba chương trình kinh tế"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 119–130",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 119–130",
+    "explanation": "Nhớ theo ba mốc 1976, 1982 và 1986. Các ưu tiên phản ánh từng bước điều chỉnh trong cách phát triển kinh tế.",
+    "optionNotes": [
+      [
+        "Đại hội V yêu cầu phát triển công nghiệp nặng vừa sức. Đại hội VI nêu cụ thể ba nhóm hàng cần tập trung."
+      ],
+      [
+        "Nông nghiệp là điểm nhấn của Đại hội V. Ba chương trình kinh tế đánh dấu mốc Đổi mới tại Đại hội VI."
+      ],
+      [
+        "V đặt trọng tâm vào nông nghiệp trong chặng đầu. Đại hội VI đề ra cả lương thực – thực phẩm, hàng tiêu dùng và hàng xuất khẩu."
+      ],
+      [
+        "Nhớ theo ba mốc 1976, 1982 và 1986. Các ưu tiên phản ánh từng bước điều chỉnh trong cách phát triển kinh tế."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IX-compare",
+    "prompt": "Cách ghép nào phân biệt đúng các điểm nhấn đối ngoại ở ba kỳ IX, X và XI?",
+    "options": [
+      "IX nêu hội nhập kinh tế quốc tế · X mở rộng hội nhập quốc tế · XI nêu lần đầu bạn và đối tác tin cậy",
+      "IX nhấn mạnh hội nhập toàn diện · X nêu bạn và đối tác tin cậy · XI chỉ nêu hội nhập kinh tế",
+      "IX và X đều chủ yếu dùng cách gọi thành viên có trách nhiệm · XI chỉ nhắc đến quan hệ song phương",
+      "IX nêu bạn và đối tác tin cậy · X nhấn mạnh hội nhập kinh tế quốc tế · XI mở rộng hội nhập quốc tế"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Đảng Cộng sản Việt Nam qua các kỳ Đại hội",
+      "detail": "GT19, PDF 147–153, 154–167 và 168–179",
+      "url": "https://baochinhphu.vn/dang-cong-san-viet-nam-qua-cac-ky-dai-hoi-102286517.htm"
+    },
+    "evidence": "GT19, PDF 147–153, 154–167 và 168–179",
+    "explanation": "Ba bước giúp nhớ sự phát triển từ phương châm xây dựng quan hệ đến phạm vi hội nhập kinh tế rồi hội nhập quốc tế.",
+    "optionNotes": [
+      [
+        "Cách gọi bạn và đối tác tin cậy gắn với IX, còn bước chuyển về phạm vi hội nhập gắn với X rồi XI."
+      ],
+      [
+        "IX gắn với cách gọi bạn và đối tác tin cậy. X và XI lần lượt đi từ hội nhập kinh tế đến phạm vi hội nhập rộng hơn."
+      ],
+      [
+        "Cụm thành viên có trách nhiệm trong cộng đồng quốc tế gắn với Đại hội XI. Nghị quyết XI đề cập phạm vi hội nhập rộng."
+      ],
+      [
+        "Ba bước giúp nhớ sự phát triển từ phương châm xây dựng quan hệ đến phạm vi hội nhập kinh tế rồi hội nhập quốc tế."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VIII-highlight",
+    "prompt": "Đại hội VIII xác định đất nước bước sang thời kỳ nào sau giai đoạn chuẩn bị tiền đề?",
+    "options": [
+      "Xác định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát",
+      "Thông qua Cương lĩnh 1991 và Chiến lược đến năm 2000",
+      "Tổng kết 20 năm Đổi mới, gắn công nghiệp hóa với kinh tế tri thức",
+      "Chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VIII",
+      "detail": "GT19, PDF 141–146",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-viii/dai-hoi-dai-bieu-toan-quoc-lan-thu-viii-cua-dang-13"
+    },
+    "evidence": "GT19, PDF 141–146",
+    "explanation": "Đại hội VIII. Đại hội VIII tổng kết 10 năm Đổi mới. Đại hội đánh giá đất nước đã cơ bản hoàn thành phần chuẩn bị tiền đề cho công nghiệp hóa.",
+    "optionNotes": [
+      [
+        "Đại hội IX. Đại hội IX gọi rõ tên mô hình kinh tế cho thời kỳ quá độ. Đại hội này cũng thông qua Chiến lược phát triển 2001–2010."
+      ],
+      [
+        "Đại hội VII. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991. Chiến lược đi cùng có mốc đích là năm 2000."
+      ],
+      [
+        "Đại hội X. Đại hội X gắn đẩy mạnh Đổi mới toàn diện và phát triển kinh tế tri thức. Về đối ngoại, Đại hội nhấn mạnh chủ động và tích cực hội nhập kinh tế quốc tế."
+      ],
+      [
+        "Đại hội VIII. Đại hội VIII tổng kết 10 năm Đổi mới. Đại hội đánh giá đất nước đã cơ bản hoàn thành phần chuẩn bị tiền đề cho công nghiệp hóa."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XIII-compare",
+    "prompt": "Ba mốc 2025, 2030 và 2045 trong mục tiêu phát triển của Đại hội XIII được ghép thế nào?",
+    "options": [
+      "2025 thu nhập trung bình cao · 2030 nước phát triển, thu nhập cao · 2045 vượt mức trung bình thấp",
+      "2025 thu nhập cao · 2030 thu nhập trung bình cao · 2045 vượt mức thu nhập trung bình thấp",
+      "2025 vượt mức thu nhập trung bình thấp · 2030 nước phát triển, thu nhập cao · 2045 thu nhập trung bình cao",
+      "2025 vượt mức thu nhập trung bình thấp · 2030 thu nhập trung bình cao · 2045 nước phát triển, thu nhập cao"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XIII",
+      "detail": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+      "url": "https://baochinhphu.vn/toan-van-nghi-quyet-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-102288263.htm"
+    },
+    "evidence": "HD24, PDF 89–92; Nghị quyết Đại hội XIII",
+    "explanation": "Mốc thứ nhất gắn với nhiệm kỳ 2021–2025, mốc thứ hai với cuối chiến lược 10 năm và mốc cuối với tầm nhìn dài hạn.",
+    "optionNotes": [
+      [
+        "Thu nhập trung bình cao gắn với mốc 2030. Đích nước phát triển và thu nhập cao gắn với 2045."
+      ],
+      [
+        "Các bậc phát triển được đặt tăng dần theo ba mốc, từ vượt trung bình thấp đến thu nhập cao."
+      ],
+      [
+        "Cặp mục tiêu cuối đã bị đảo. Mốc 2045 là mục tiêu về nước phát triển có thu nhập cao."
+      ],
+      [
+        "Mốc thứ nhất gắn với nhiệm kỳ 2021–2025, mốc thứ hai với cuối chiến lược 10 năm và mốc cuối với tầm nhìn dài hạn."
+      ]
+    ]
+  },
+  {
+    "id": "DH-VI-time",
+    "prompt": "Kỳ Đại hội nào họp 15–18/12/1986 tại Hà Nội?",
+    "options": [
+      "Đại hội VII",
+      "Đại hội V",
+      "Đại hội IV",
+      "Đại hội VI"
+    ],
+    "answer": 3,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội VI",
+      "detail": "GT19, PDF 128–133",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-vi/dai-hoi-dai-bieu-toan-quoc-lan-thu-vi-cua-dang-19"
+    },
+    "evidence": "GT19, PDF 128–133",
+    "explanation": "Đại hội VI họp 15–18/12/1986 tại Hà Nội. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế.",
+    "optionNotes": [
+      [
+        "Đại hội VII họp 24–27/6/1991 tại Hội trường Ba Đình, Hà Nội. Đại hội VII xác định những đặc trưng và phương hướng xây dựng chủ nghĩa xã hội trong Cương lĩnh 1991."
+      ],
+      [
+        "Đại hội V họp 27–31/3/1982 tại Hà Nội. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu."
+      ],
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ],
+      [
+        "Đại hội VI họp 15–18/12/1986 tại Hà Nội. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ]
+    ]
+  },
+  {
+    "id": "DH-II-time",
+    "prompt": "Kỳ Đại hội nào họp 11–19/2/1951 tại Chiêm Hóa, Tuyên Quang?",
+    "options": [
+      "Đại hội III",
+      "Đại hội II",
+      "Đại hội I",
+      "Đại hội IV"
+    ],
+    "answer": 1,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội II",
+      "detail": "GT19, PDF 77–81",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-ii/dai-hoi-dai-bieu-toan-quoc-lan-thu-ii-26"
+    },
+    "evidence": "GT19, PDF 77–81",
+    "explanation": "Đại hội II họp 11–19/2/1951 tại Chiêm Hóa, Tuyên Quang. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai.",
+    "optionNotes": [
+      [
+        "Đại hội III họp 5–10/9/1960 tại Hà Nội. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân."
+      ],
+      [
+        "Đại hội II họp 11–19/2/1951 tại Chiêm Hóa, Tuyên Quang. Trong kháng chiến chống Pháp, Đại hội II đưa Đảng ra hoạt động công khai."
+      ],
+      [
+        "Đại hội I họp 27–31/3/1935 tại Ma Cao. Đại hội I họp sau giai đoạn phong trào 1930–1931 bị đàn áp."
+      ],
+      [
+        "Đại hội IV họp 14–20/12/1976 tại Hà Nội. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước."
+      ]
+    ]
+  },
+  {
+    "id": "DH-XI-person",
+    "prompt": "Ai lần đầu giữ chức Tổng Bí thư tại đầu khóa XI, khi Cương lĩnh được bổ sung năm 2011?",
+    "options": [
+      "Nguyễn Phú Trọng",
+      "Tô Lâm",
+      "Nông Đức Mạnh",
+      "Đỗ Mười"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội XI",
+      "detail": "GT19, PDF 168–179",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-xi/nien-bieu-toan-khoa-4"
+    },
+    "evidence": "GT19, PDF 168–179",
+    "explanation": "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII.",
+    "optionNotes": [
+      [
+        "Lần đầu giữ chức Tổng Bí thư ở đầu khóa XI năm 2011 và được bầu lại tại đầu khóa XII rồi XIII."
+      ],
+      [
+        "Giữ chức Tổng Bí thư vào cuối khóa XIII và được bầu tiếp tục giữ chức tại hội nghị đầu khóa XIV vào ngày 23/1/2026."
+      ],
+      [
+        "Giữ chức Tổng Bí thư ở đầu khóa IX năm 2001 và được bầu lại ở đầu khóa X năm 2006."
+      ],
+      [
+        "Giữ chức Tổng Bí thư từ Đại hội VII năm 1991 và được bầu lại vào đầu khóa VIII năm 1996."
+      ]
+    ]
+  },
+  {
+    "id": "DH-IV-highlight",
+    "prompt": "Đại hội IV, kỳ họp đầu tiên sau thống nhất nhà nước, có quyết định nào về tên Đảng?",
+    "options": [
+      "Đổi tên thành Đảng Cộng sản Việt Nam sau thống nhất",
+      "Xác định nông nghiệp là mặt trận hàng đầu của chặng đường đầu tiên",
+      "Đề ra hai chiến lược cách mạng phù hợp với hai miền",
+      "Khởi xướng Đổi mới, đưa ra ba chương trình kinh tế lớn"
+    ],
+    "answer": 0,
+    "source": {
+      "title": "Văn kiện và niên biểu Đại hội IV",
+      "detail": "GT19, PDF 119–123",
+      "url": "https://tulieuvankien.dangcongsan.vn/ban-chap-hanh-trung-uong-dang/dai-hoi-dang/lan-thu-iv/dai-hoi-dai-bieu-toan-quoc-lan-thu-iv-cua-dang-22"
+    },
+    "evidence": "GT19, PDF 119–123",
+    "explanation": "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước.",
+    "optionNotes": [
+      [
+        "Đại hội IV. Đây là kỳ Đại hội đầu tiên sau thống nhất về mặt nhà nước. Đại hội đưa ra đường lối xây dựng chủ nghĩa xã hội trên phạm vi cả nước."
+      ],
+      [
+        "Đại hội V. Đại hội V ưu tiên nông nghiệp và hàng tiêu dùng trong chặng đầu. Công nghiệp nặng phát triển ở mức vừa sức, phục vụ nông nghiệp và công nghiệp nhẹ."
+      ],
+      [
+        "Đại hội III. Miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân. Hai chiến lược cùng hướng đến giải phóng miền Nam và thống nhất đất nước."
+      ],
+      [
+        "Đại hội VI. Đại hội VI đánh giá những hạn chế trước Đổi mới và đề ra lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu là ba chương trình kinh tế."
+      ]
+    ]
+  }
+]

@@ -188,9 +188,10 @@ h1[tabindex]:focus, h2[tabindex]:focus { outline: none; }
 .result-metric span { display: block; font-size: 1.65rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .result-note + .result-note { margin-top: 8px; }
 .result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 17px; }
-@media (max-width: 520px) {
+@media (max-width: 690px) {
   .variant-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px; }
   .variant-nav a { display: grid; place-items: center; padding: 7px 4px; font-size: .875rem; }
+  .variant-nav a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @media (max-width: 450px) {
   .frame { width: calc(100% - 26px); }
